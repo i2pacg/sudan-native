@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "homepage": "https://sudan-native.ibrahimomer.net/",
   "repository": "https://github.com/i2pacg/sudan-native",
+  "privacyPolicyUrl": "https://sudan-native.ibrahimomer.net/privacy",
   "author": { "name": "Ibrahim Omer", "url": "https://ibrahimomer.net" },
   "keywords": ["sudanese", "arabic", "sudanese-arabic", "sudan", "khartoum", "dialect", "سوداني"],
   "description": "Your assistant speaks Sudanese Arabic the way we do. It can also sum up a long answer in a few words of Sudanese (من الاخر)."
