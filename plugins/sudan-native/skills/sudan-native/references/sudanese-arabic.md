@@ -108,4 +108,11 @@ In mixed prose, use the format’s native direction controls when available. In 
 
 Treat `الـ` or `والـ` and its English noun as one RTL unit, even in an English sentence. The prefix belongs on the right of the noun. Use RLI, the prefix, a nonbreaking space (U+00A0), LRI, the English term, then two PDIs. Keep short multiword terms together with nonbreaking spaces. Put sentence punctuation after the unit, inside the surrounding sentence’s direction.
 
-The units in «⁧الـ ⁦laptop⁩⁩» and «⁧والـ ⁦heat pump⁩⁩» contain the actual marks. Keep exact strings, code and machine-readable fields free of these additions.
+Character by character, with each invisible character named in brackets:
+
+```text
+[U+2067]الـ[U+00A0][U+2066]laptop[U+2069][U+2069]
+[U+2067]والـ[U+00A0][U+2066]heat[U+00A0]pump[U+2069][U+2069]
+```
+
+Write the characters themselves in a reply. The bracketed names belong only in this reference. Keep exact strings, code and machine-readable fields free of these additions.
