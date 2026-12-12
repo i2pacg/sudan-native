@@ -1,0 +1,17 @@
+{
+    "name": "sudan-native/expressions",
+    "description": "Sudanese expression lookup for Sudan Native",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "ext-mbstring": "*",
+        "mcp/sdk": "^0.10",
+        "guzzlehttp/psr7": "^2.8"
+    },
+    "autoload": {
+        "psr-4": { "SudanNative\\": "src/" }
+    },
+    "config": {
+        "allow-plugins": { "php-http/discovery": false }
+    }
+}

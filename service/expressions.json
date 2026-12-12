@@ -1,0 +1,1218 @@
+[
+  {
+    "expression": "ساي",
+    "aliases": [
+      "sai",
+      "saay"
+    ],
+    "senses": [
+      {
+        "meaning": "من غير سبب معيّن.",
+        "example": "مالك بتضحك؟ ساي، ما في شي.",
+        "usage": "بتجي براها في الرد على «ليه؟»."
+      },
+      {
+        "meaning": "الموضوع بسيط، ما بستاهل كل دا.",
+        "example": "ما تتكلّفوا، دي لَمّة ساي.",
+        "usage": "لو بتحدّد الزمن أو العدد، قول «يومين بس»."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "ساكت",
+    "aliases": [
+      "sakit",
+      "saakit"
+    ],
+    "senses": [
+      {
+        "meaning": "ما بتكلّم.",
+        "example": "طول المشوار كان ساكت.",
+        "usage": "هنا بتوصف الزول ذاتو."
+      },
+      {
+        "meaning": "من غير سبب.",
+        "example": "صحّاني من النوم ساكت.",
+        "usage": "بعد الفعل ممكن تجي بمعنى «ساي»."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "بس",
+    "aliases": [],
+    "senses": [
+      {
+        "meaning": "دا القدر المطلوب وكفاية.",
+        "example": "أديني رغيفتين بس.",
+        "usage": "بعد العدد بتحدّد الكمية."
+      },
+      {
+        "meaning": "لكن في حاجة تانية.",
+        "example": "بجي معاكم، بس ما بطوّل.",
+        "usage": "بتربط الكلام الفات بشرط أو تحفّظ."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "طوالي",
+    "aliases": [
+      "tawali",
+      "6awali"
+    ],
+    "senses": [
+      {
+        "meaning": "في نفس اللحظة، من غير تأخير.",
+        "example": "أول ما قريت الرسالة اتصلت طوالي.",
+        "usage": "حاجة حصلت ووراها التانية."
+      },
+      {
+        "meaning": "كل مرة، أو أغلب الوقت.",
+        "example": "طوالي بنلقى الدكان دا قافل.",
+        "usage": "بتحكي عن عادة بتتكرّر."
+      },
+      {
+        "meaning": "قدّام من غير ما تلف.",
+        "example": "أمشي طوالي لحدي الإشارة.",
+        "usage": "في وصف الطريق."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "تاني",
+    "aliases": [
+      "tani",
+      "taani"
+    ],
+    "senses": [
+      {
+        "meaning": "مرة كمان.",
+        "example": "الصوت قطّع، قول الكلام دا تاني.",
+        "usage": "الفعل نفسو بتعيدو."
+      },
+      {
+        "meaning": "واحد غير دا.",
+        "example": "ما عندكم لون تاني؟",
+        "usage": "بتسأل عن بديل."
+      },
+      {
+        "meaning": "البجي بعد الأول.",
+        "example": "نزلنا في تاني محطة.",
+        "usage": "قبل الاسم بتدل على الترتيب."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "بعدين",
+    "aliases": [
+      "ba3dein",
+      "ba3den"
+    ],
+    "senses": [
+      {
+        "meaning": "بعد شوية أو في وقت جاي.",
+        "example": "خلّينا نكمّل بعدين.",
+        "usage": "بتأجّل الحاجة من غير ما تحدّد ساعة."
+      },
+      {
+        "meaning": "وفوق دا كلو.",
+        "example": "المحل بعيد، وبعدين الليلة قافل.",
+        "usage": "بتضيف سبب تاني لكلامك."
+      }
+    ]
+  },
+  {
+    "expression": "هسي",
+    "aliases": [
+      "هسة",
+      "اسي",
+      "هسع",
+      "hasi",
+      "hassi",
+      "hassa"
+    ],
+    "senses": [
+      {
+        "meaning": "في الوقت دا.",
+        "example": "أنا هسي في السوق.",
+        "usage": "«هسي دي» بتأكّد إنك بتتكلم عن اللحظة دي."
+      },
+      {
+        "meaning": "قبل شوية.",
+        "example": "هسي شفتو مارق من هنا.",
+        "usage": "مع فعل حصل قريب، الزمن فات لكن ما بعيد."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "الليلة",
+    "aliases": [
+      "alleila",
+      "al leila"
+    ],
+    "senses": [
+      {
+        "meaning": "اليوم دا كلو.",
+        "example": "الليلة من الصباح الكهرباء قاطعة.",
+        "usage": "ممكن الكلام يكون عن الصباح أو الضهر."
+      },
+      {
+        "meaning": "بعد المغرب أو بالليل.",
+        "example": "نتلاقى الليلة بعد العشا.",
+        "usage": "معاد العشا هنا هو البحدّد الوقت."
+      }
+    ]
+  },
+  {
+    "expression": "لسه",
+    "aliases": [
+      "لسة",
+      "lissa",
+      "lisa"
+    ],
+    "senses": [
+      {
+        "meaning": "الحاجة مستمرة لحدي هسي.",
+        "example": "المطر لسه صابّ.",
+        "usage": "الفعل بدأ وما وقف."
+      },
+      {
+        "meaning": "الحاجة ما حصلت لحدي هسي.",
+        "example": "خلصتوا؟ لسه، فاضل لينا صفحتين.",
+        "usage": "في الرد القصير بتفهم النفي من السؤال."
+      }
+    ]
+  },
+  {
+    "expression": "من بدري",
+    "aliases": [
+      "min badri"
+    ],
+    "senses": [
+      {
+        "meaning": "من أول النهار.",
+        "example": "فتحنا الدكان من بدري.",
+        "usage": "الكلام عن وقت بداية الشغل."
+      },
+      {
+        "meaning": "من زمان، قبل الحكاية دي.",
+        "example": "أنا من بدري قلت ليكم الطريق دا مقفول.",
+        "usage": "ممكن يكون فيها عتاب على تنبيه فات."
+      }
+    ]
+  },
+  {
+    "expression": "لحدي",
+    "aliases": [
+      "la7adi"
+    ],
+    "senses": [
+      {
+        "meaning": "الحاجة مستمرة لوقت معيّن.",
+        "example": "استنّينا لحدي المغرب.",
+        "usage": "بعدها زمن أو حاجة بتحصل."
+      },
+      {
+        "meaning": "لغاية مكان معيّن.",
+        "example": "بوصل معاك لحدي الباب.",
+        "usage": "بتبيّن المشوار بنتهي وين."
+      }
+    ]
+  },
+  {
+    "expression": "متين",
+    "aliases": [
+      "mateen",
+      "meteen"
+    ],
+    "senses": [
+      {
+        "meaning": "في ياتو وقت؟",
+        "example": "القطر بتحرّك متين؟",
+        "usage": "«لمتين؟» بتسأل الحاجة حتستمر لحدي متين."
+      }
+    ]
+  },
+  {
+    "expression": "ياتو",
+    "aliases": [
+      "يا تو",
+      "yato",
+      "yatu"
+    ],
+    "senses": [
+      {
+        "meaning": "بتسأل عن واحد من كم خيار.",
+        "example": "إنتو نازلين في ياتو محطة؟",
+        "usage": "في السؤال عن يوم محدّد بتقول «ياتو يوم؟»."
+      }
+    ]
+  },
+  {
+    "expression": "شنو",
+    "aliases": [
+      "shino",
+      "shinu",
+      "shno"
+    ],
+    "senses": [
+      {
+        "meaning": "بتسأل عن حاجة أو معناها.",
+        "example": "الجرس دا حق شنو؟",
+        "usage": "ممكن تجي براها لو ما سمعت الكلام."
+      },
+      {
+        "meaning": "بتستغرب من حاجة سمعتها.",
+        "example": "شنو؟ الحفلة اتلغت؟",
+        "usage": "الكلام الجاي بعدها بوريك سبب الدهشة."
+      }
+    ]
+  },
+  {
+    "expression": "منو",
+    "aliases": [
+      "mino",
+      "minu"
+    ],
+    "senses": [
+      {
+        "meaning": "بتسأل عن زول.",
+        "example": "المفتاح مع منو؟",
+        "usage": "في «أخدت المفتاح منّو» المعنى بتغيّر. هنا إنت أخدتو من الزول دا."
+      }
+    ]
+  },
+  {
+    "expression": "كدي",
+    "aliases": [
+      "kidi",
+      "kedi"
+    ],
+    "senses": [
+      {
+        "meaning": "جرّب الحاجة دي الأول.",
+        "example": "كدي جرّب افتحو من جوّة.",
+        "usage": "بتجي قبل الطلب. لو قصدك «بالطريقة دي»، بتتكتب «كدا»، زي «ختّو كدا»."
+      }
+    ]
+  },
+  {
+    "expression": "كدا",
+    "aliases": [
+      "kida",
+      "keda"
+    ],
+    "senses": [
+      {
+        "meaning": "بالطريقة دي.",
+        "example": "أيوة، أمسك الطرف دا كدا.",
+        "usage": "بتشاور أو بتوري الزول يعمل الحاجة كيف."
+      },
+      {
+        "meaning": "بالوضع البقينا فيهو دا.",
+        "example": "كدا حنفوّت البص.",
+        "usage": "بتقول الحيحصل لو الحال فضل زي ما هو."
+      }
+    ]
+  },
+  {
+    "expression": "عشان كدا",
+    "aliases": [
+      "عشان كدي",
+      "3ashan kidi",
+      "3ashan kida"
+    ],
+    "senses": [
+      {
+        "meaning": "عشان السبب دا.",
+        "example": "التلفون كان صامت، عشان كدا ما سمعتك.",
+        "usage": "بتقول السبب أول، وبعد «عشان كدا» بتقول الحصل بسببو."
+      }
+    ]
+  },
+  {
+    "expression": "ما كدا",
+    "aliases": [
+      "مش كدا",
+      "موش كدا",
+      "ما كدي",
+      "مش كدي",
+      "موش كدي",
+      "ma kida",
+      "ma kidi"
+    ],
+    "senses": [
+      {
+        "meaning": "الكلام دا صاح؟",
+        "example": "إنتو ساكنين قريب من هنا، ما كدا؟",
+        "usage": "في آخر الكلام بتطلب تأكيد. ممكن برضو تقول «مش كدا؟» أو «موش كدا؟»."
+      }
+    ]
+  },
+  {
+    "expression": "عاد",
+    "aliases": [
+      "3ad",
+      "3aad"
+    ],
+    "senses": [
+      {
+        "meaning": "طيب، بعد الحصل دا؟",
+        "example": "القروش ما كفّت. هسي عاد نعمل شنو؟",
+        "usage": "بتردّ الكلام للموقف الهسي قدّامكم."
+      }
+    ]
+  },
+  {
+    "expression": "من الآخر",
+    "aliases": [
+      "min al akhir",
+      "min al akher",
+      "min el a5er",
+      "min el akher"
+    ],
+    "senses": [
+      {
+        "meaning": "أديني المهم في كلمتين.",
+        "example": "من الآخر، نمشي ولّا نستنى؟",
+        "usage": "لو جات براها بعد كلام طويل، الزول داير الخلاصة."
+      },
+      {
+        "meaning": "حأقول ليك رأيي عديل.",
+        "example": "من الآخر، السعر دا ما بناسبنا.",
+        "usage": "المتكلّم هنا هو البيدي الخلاصة."
+      }
+    ]
+  },
+  {
+    "expression": "زول",
+    "aliases": [
+      "zol",
+      "zool"
+    ],
+    "senses": [
+      {
+        "meaning": "واحد من الناس.",
+        "example": "في زول خلّى شنطتو هنا.",
+        "usage": "«أي زول» بتشمل الناس كلهم."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "يا زول",
+    "aliases": [
+      "يا زولة",
+      "ya zol",
+      "ya zool"
+    ],
+    "senses": [
+      {
+        "meaning": "بتنادي صاحبك أو بتلفت نظرو.",
+        "example": "يا زول، نسيت مفتاحك!",
+        "usage": "بين الأصحاب. للواحدة بتقول «يا زولة»."
+      },
+      {
+        "meaning": "بتستغرب من الكلام السمعتو.",
+        "example": "يا زول! بعت العربية جد جد؟",
+        "usage": "النبرة والسؤال البعدها بيفرّقوها من النداء العادي."
+      }
+    ]
+  },
+  {
+    "expression": "ياخ",
+    "aliases": [
+      "ياخي",
+      "yakh",
+      "yakhi"
+    ],
+    "senses": [
+      {
+        "meaning": "نداء فيهو مودة.",
+        "example": "ياخ مشتاقين، إنت وين؟",
+        "usage": "في الونسة بين الأصحاب."
+      },
+      {
+        "meaning": "بتبيّن إنك اتضايقت.",
+        "example": "ياخ كل مرة نفس القصة!",
+        "usage": "التكرار والنبرة فيهم عتاب."
+      }
+    ]
+  },
+  {
+    "expression": "بت",
+    "aliases": [
+      "bit",
+      "bitt"
+    ],
+    "senses": [
+      {
+        "meaning": "بنية.",
+        "example": "في بت بتسأل منك برّة.",
+        "usage": "بتوصف البت من غير ما تذكر أهلها."
+      },
+      {
+        "meaning": "بنت زول معيّن.",
+        "example": "دي بت خالتي، ساكنة معانا.",
+        "usage": "الاسم البعدها بوريك صلتها بالزول."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "فردة",
+    "aliases": [
+      "farda"
+    ],
+    "senses": [
+      {
+        "meaning": "صاحب قريب منك.",
+        "example": "يا فردة، وين مختفي مننا؟",
+        "usage": "بين الأصحاب، وبتسمعها في النداء «يا فردة»."
+      },
+      {
+        "meaning": "واحدة من حاجتين بجوا مع بعض.",
+        "example": "لقيت فردة الجزمة، التانية وين؟",
+        "usage": "في الجزم والشرابات والحاجات البتجي بالجوز."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "ناس",
+    "aliases": [
+      "naas"
+    ],
+    "senses": [
+      {
+        "meaning": "جماعة من الناس.",
+        "example": "في ناس برّة مستنّينك.",
+        "usage": "ما شرط تكون بتعرفهم."
+      },
+      {
+        "meaning": "أهل زول أو جماعتو.",
+        "example": "ماشيين نبارك لي ناس خالتي.",
+        "usage": "الزيارة للبيت وأهلو."
+      },
+      {
+        "meaning": "أهل حتّة أو الشغّالين فيها.",
+        "example": "ناس المخبز قالوا العيش بجهز بعد شوية.",
+        "usage": "الاسم البعدها بحدّد الجماعة."
+      }
+    ]
+  },
+  {
+    "expression": "نسابة",
+    "aliases": [
+      "nasaba",
+      "nasaaba"
+    ],
+    "senses": [
+      {
+        "meaning": "أهل بينك وبينهم عرس.",
+        "example": "نحنا وجيراننا بقينا نسابة بعد عرس أخوي.",
+        "usage": "أهل مرتك أو راجلك، وبرضو الأهل الاتناسبوا معاكم."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "معليش",
+    "aliases": [
+      "معلش",
+      "ma3leesh",
+      "ma3lish"
+    ],
+    "senses": [
+      {
+        "meaning": "بعتذر ليك على الحصل.",
+        "example": "معليش، نسيت أرجّع ليك الكتاب.",
+        "usage": "الاعتذار جاي من الزول القصّر."
+      },
+      {
+        "meaning": "حصل خير، ما تشيل هم.",
+        "example": "معليش، أنا ذاتي جيت هسي.",
+        "usage": "رد على زول اعتذر ليك."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "ما تشيل هم",
+    "aliases": [
+      "ما تشيلي هم",
+      "ما تشيلوا هم",
+      "ma tsheel ham"
+    ],
+    "senses": [
+      {
+        "meaning": "أطمن، الحكاية دي مقدور عليها.",
+        "example": "ما تشيل هم المشوار، بمرّ عليك.",
+        "usage": "بتطمن الزول وبتوريهو حتساعدو كيف."
+      }
+    ]
+  },
+  {
+    "expression": "داير",
+    "aliases": [
+      "دايرة",
+      "دايرين",
+      "dayir",
+      "dayer",
+      "daayir"
+    ],
+    "senses": [
+      {
+        "meaning": "نفسك في حاجة.",
+        "example": "داير أشوف المقاس الكبير.",
+        "usage": "«دايرة» للواحدة و«دايرين» للجماعة."
+      },
+      {
+        "meaning": "محتاج لحاجة.",
+        "example": "الباب دا داير زيت.",
+        "usage": "لما توصف حاجة، بتقول الناقصها شنو."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "قاعد",
+    "aliases": [
+      "قاعدة",
+      "قاعدين",
+      "ga3id",
+      "ga3ed"
+    ],
+    "senses": [
+      {
+        "meaning": "موجود في المكان.",
+        "example": "أحمد قاعد؟ لا، مرق السوق.",
+        "usage": "السؤال عن وجودو، ممكن يكون واقف."
+      },
+      {
+        "meaning": "بتوصف حاجة بتحصل هسي.",
+        "example": "أحمد قاعد يغسل العربية.",
+        "usage": "الفعل البعدها بوريك الشغل الحاصل."
+      },
+      {
+        "meaning": "جالس.",
+        "example": "كان قاعد في الكرسي القريب من الباب.",
+        "usage": "الكلام هنا عن القعدة ذاتها."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "ما في",
+    "aliases": [
+      "مافي",
+      "ماف",
+      "mafi"
+    ],
+    "senses": [
+      {
+        "meaning": "الحاجة ما موجودة.",
+        "example": "ما في سكر في البيت.",
+        "usage": "«ماف» مختصرة في الونسة والرسائل."
+      },
+      {
+        "meaning": "الزول غايب عن المكان.",
+        "example": "المدير ما في، برجع العصر.",
+        "usage": "ممكن يرجع بعد شوية."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "براهو",
+    "aliases": [
+      "براها",
+      "براهم",
+      "baraho",
+      "baraahu"
+    ],
+    "senses": [
+      {
+        "meaning": "ما في زول معاهو.",
+        "example": "أخوي كان براهو في الحوش.",
+        "usage": "الزول كان لوحدو."
+      },
+      {
+        "meaning": "من غير ما زول يتدخّل.",
+        "example": "الباب اتقفل براهو.",
+        "usage": "بتحكي عن حاجة حصلت من نفسها."
+      }
+    ]
+  },
+  {
+    "expression": "ذاتو",
+    "aliases": [
+      "زاتو",
+      "zato",
+      "zaato"
+    ],
+    "senses": [
+      {
+        "meaning": "نفس الزول أو نفس الشي.",
+        "example": "دا القلم ذاتو الكنت بفتّش عليهو.",
+        "usage": "بتأكّد إنو نفسو بالضبط."
+      },
+      {
+        "meaning": "كمان، حتى هو.",
+        "example": "أبوي ذاتو ما عرفني في الصورة.",
+        "usage": "بتلفت النظر لزول ما كنت متوقّعو."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "شديد",
+    "aliases": [
+      "shadeed",
+      "shadid"
+    ],
+    "senses": [
+      {
+        "meaning": "كتير، لدرجة كبيرة.",
+        "example": "الشاي حلو شديد، خفّف السكر شوية.",
+        "usage": "بعد الصفة بتقوّي معناها."
+      },
+      {
+        "meaning": "قوي.",
+        "example": "الهواء الليلة شديد.",
+        "usage": "هنا هي الصفة براها."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "سمح",
+    "aliases": [
+      "سمحة",
+      "samih",
+      "sami7"
+    ],
+    "senses": [
+      {
+        "meaning": "حلو، شكلو بعجبك.",
+        "example": "التوب دا لونو سمح.",
+        "usage": "مدح للشكل أو اللون."
+      },
+      {
+        "meaning": "طيب، اتفقنا.",
+        "example": "سمح، نتلاقى بكرة الصباح.",
+        "usage": "رد على اقتراح."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "حبّة",
+    "aliases": [
+      "7abba",
+      "habba"
+    ],
+    "senses": [
+      {
+        "meaning": "شوية.",
+        "example": "قرّب الكرسي حبّة.",
+        "usage": "بتجي مع المسافة والزمن والكمية."
+      },
+      {
+        "meaning": "واحدة من حاجة بتتعدّ.",
+        "example": "فاضلة حبّة طماطم في التلاجة.",
+        "usage": "الاسم البعدها بوريك البتعدّو شنو."
+      }
+    ]
+  },
+  {
+    "expression": "بالتقيل",
+    "aliases": [
+      "bil tageel"
+    ],
+    "senses": [
+      {
+        "meaning": "بقوّة وبكمية كبيرة.",
+        "example": "المطر الليلة نزل بالتقيل.",
+        "usage": "في الونسة لما الحاجة تجي بقوّتها."
+      }
+    ]
+  },
+  {
+    "expression": "كلو كلو",
+    "aliases": [
+      "kullu kullu",
+      "kolo kolo"
+    ],
+    "senses": [
+      {
+        "meaning": "نهائي، ولا شوية.",
+        "example": "من الصباح ما أكلت كلو كلو.",
+        "usage": "مع النفي بتأكّد إنو ولا حاجة حصلت."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "برضو",
+    "aliases": [
+      "bardu",
+      "bardo"
+    ],
+    "senses": [
+      {
+        "meaning": "كمان.",
+        "example": "أنا برضو ماشي السوق.",
+        "usage": "بتضيف زول أو حاجة."
+      },
+      {
+        "meaning": "حتى بعد الحصل دا.",
+        "example": "غيّرنا البطارية وبرضو الساعة ما اشتغلت.",
+        "usage": "النتيجة ما اتغيّرت مع إنك جرّبت حاجة تانية."
+      }
+    ],
+    "sources": [
+      "https://www.speaksudanese.com/adverbs"
+    ]
+  },
+  {
+    "expression": "مرق",
+    "aliases": [
+      "marag"
+    ],
+    "senses": [
+      {
+        "meaning": "طلع من المكان.",
+        "example": "مرق من البيت بدري.",
+        "usage": "الزول نفسو هو الطلع."
+      },
+      {
+        "meaning": "طلّع حاجة من محلّها.",
+        "example": "مرق المفتاح من جيبو.",
+        "usage": "هنا في حاجة أخدها من جوّة."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "خشّ",
+    "aliases": [
+      "khash",
+      "5ash"
+    ],
+    "senses": [
+      {
+        "meaning": "دخل.",
+        "example": "الكديس خشّ المطبخ.",
+        "usage": "من برّة لجوّة."
+      },
+      {
+        "meaning": "دخل في موضوع أو ورطة.",
+        "example": "خشّ في نقاش طويل مع الجيران.",
+        "usage": "الحكاية عن مشاركتو في الكلام."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "ختّ",
+    "aliases": [
+      "ختيت",
+      "khut",
+      "5ut"
+    ],
+    "senses": [
+      {
+        "meaning": "خلّي الحاجة في محل معيّن.",
+        "example": "ختّ الموية في التلاجة.",
+        "usage": "لو بتحكي عن نفسك بتقول «ختّيت»."
+      }
+    ]
+  },
+  {
+    "expression": "ختّ في بالك",
+    "aliases": [
+      "5ut fi balak"
+    ],
+    "senses": [
+      {
+        "meaning": "أعمل حسابك للحاجة دي.",
+        "example": "ختّ في بالك، يوم الجمعة بنقفل بدري.",
+        "usage": "تنبيه لحاجة ممكن تغيّر خطتك."
+      }
+    ]
+  },
+  {
+    "expression": "حصّل",
+    "aliases": [
+      "7assal"
+    ],
+    "senses": [
+      {
+        "meaning": "لحق حاجة قبل ما تفوتو.",
+        "example": "جرى لحدي الموقف وحصّل البص.",
+        "usage": "الزمن كان ضيّق لكن لحق."
+      },
+      {
+        "meaning": "لحق زول سبقو.",
+        "example": "أخوي مشى قدّامي وحصّلتو عند الدكان.",
+        "usage": "الاتنين بقوا في حتّة واحدة."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "جهجه",
+    "aliases": [
+      "jahjah"
+    ],
+    "senses": [
+      {
+        "meaning": "لخبط الزول وخلّاه ما عارف يبدأ من وين.",
+        "example": "تغيير المواعيد جهجه الناس.",
+        "usage": "بتتقال لما الترتيب يضيع."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "دقس",
+    "aliases": [
+      "dagas"
+    ],
+    "senses": [
+      {
+        "meaning": "غفل وفاتت عليهو حاجة.",
+        "example": "دقس ونزل في المحطة الغلط.",
+        "usage": "بين الأصحاب بتتقال بالضحك لو الغلطة بسيطة."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "غلبني",
+    "aliases": [
+      "غلبتني",
+      "ghalabni"
+    ],
+    "senses": [
+      {
+        "meaning": "حاولت وما قدرت.",
+        "example": "الباب دا غلبني، أفتحو كيف؟",
+        "usage": "المشكلة في الحاجة البتحاول تعملها."
+      },
+      {
+        "meaning": "فاز عليّ.",
+        "example": "أخوي غلبني في الشطرنج.",
+        "usage": "في اللعب والمنافسة."
+      }
+    ]
+  },
+  {
+    "expression": "ما غالبنا",
+    "aliases": [
+      "ma ghalibna"
+    ],
+    "senses": [
+      {
+        "meaning": "بنقدر نعملو من غير تعب.",
+        "example": "التوصيل ما غالبنا، بس ورّونا البيت وين.",
+        "usage": "ردّ على زول خايف يتقّل عليكم."
+      }
+    ]
+  },
+  {
+    "expression": "في الفاضي",
+    "aliases": [
+      "fil fadi"
+    ],
+    "senses": [
+      {
+        "meaning": "التعب راح من غير فايدة.",
+        "example": "مشينا المشوار دا كلو في الفاضي، لقيناهم قفلوا.",
+        "usage": "بتتقال بعد ما المحاولة تفشل."
+      }
+    ]
+  },
+  {
+    "expression": "مشي حالك",
+    "aliases": [
+      "حل مشي حالك",
+      "mashi 7alak"
+    ],
+    "senses": [
+      {
+        "meaning": "حلّ بنفع شوية لحدي ما تصلّح أصل المشكلة.",
+        "example": "ربطناها بسلك، دا حل مشّي حالك.",
+        "usage": "الحاجة بتمشي هسي والمشكلة لسه موجودة."
+      }
+    ]
+  },
+  {
+    "expression": "شغل أي كلام",
+    "aliases": [
+      "shoghol ay kalam"
+    ],
+    "senses": [
+      {
+        "meaning": "شغل ما معمول كويس.",
+        "example": "الدرج ما بقفل، دا شغل أي كلام.",
+        "usage": "نقد مباشر لطريقة الشغل."
+      }
+    ]
+  },
+  {
+    "expression": "شغل كشا مشا",
+    "aliases": [
+      "كشا مشا"
+    ],
+    "senses": [
+      {
+        "meaning": "شغل عملوهو كيف ما اتفق.",
+        "example": "كل باب بمقاس، دا شغل كشا مشا.",
+        "usage": "أقسى من «شغل أي كلام»، فيها استهزاء."
+      }
+    ]
+  },
+  {
+    "expression": "خشمو خفيف",
+    "aliases": [
+      "خشمها خفيف"
+    ],
+    "senses": [
+      {
+        "meaning": "ما بحفظ السر.",
+        "example": "ما تقول ليهو موضوع الهدية، خشمو خفيف.",
+        "usage": "وصف بعيب الزول، حتى لو اتقال بالضحك."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "قلبو رهيف",
+    "aliases": [
+      "قلبها رهيف"
+    ],
+    "senses": [
+      {
+        "meaning": "حنين وبتأثّر بسرعة.",
+        "example": "أبوي قلبو رهيف، بكى معانا يوم السفر.",
+        "usage": "بتتقال عن الحنية وسرعة التأثّر."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "قلبو حار",
+    "aliases": [
+      "قلبها حار"
+    ],
+    "senses": [
+      {
+        "meaning": "بزعل وبتنرفز بسرعة.",
+        "example": "قلبو حار، من أول كلمة رفع صوتو.",
+        "usage": "لو الكلام عن خناق، المقصود سرعة الغضب."
+      },
+      {
+        "meaning": "ما بسكت على الغلط.",
+        "example": "قلبو حار، ما بشوف زول مظلوم ويخلّيه.",
+        "usage": "هنا مدح لوقفتو مع الناس."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "جا يكحّلها عماها",
+    "aliases": [
+      "داير يكحلها قام عماها",
+      "جا يكحلها قام عماها"
+    ],
+    "senses": [
+      {
+        "meaning": "حاول يصلّح حاجة زادها خراب.",
+        "example": "جا يكحّلها عماها، مسح البقعة خرّم القميص.",
+        "usage": "بتتقال بحسرة أو بالضحك حسب حجم الخسارة."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "راقد",
+    "aliases": [
+      "ragid",
+      "raageed"
+    ],
+    "senses": [
+      {
+        "meaning": "متمدّد.",
+        "example": "الولد راقد في العنقريب بقرأ.",
+        "usage": "ممكن يكون صاحي."
+      },
+      {
+        "meaning": "كتير ومتوفّر.",
+        "example": "المانجو في السوق راقد.",
+        "usage": "لما يكون الكلام عن وفرة الحاجة."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "راقد هبطرش",
+    "aliases": [
+      "راقد وهبطرش",
+      "راقد و هبطرش"
+    ],
+    "senses": [
+      {
+        "meaning": "متوفّر بكميات كبيرة.",
+        "example": "الموسم دا المانجو راقد هبطرش في السوق.",
+        "usage": "بتتقال في الونسة لما الحاجة تكون كتيرة شديد وساهل تلقاها."
+      }
+    ],
+    "sources": [
+      "https://www.alrakoba.net/582012/راقدين-سلطة/",
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "نفير",
+    "aliases": [
+      "nafeer",
+      "nafir"
+    ],
+    "senses": [
+      {
+        "meaning": "ناس اتلمّوا يساعدوا بعض من غير قروش.",
+        "example": "أهل الحِلّة عملوا نفير لنضافة المدرسة.",
+        "usage": "الناس بتشارك بوقتها وشغلها."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "جبنة",
+    "aliases": [
+      "jabana",
+      "jabanna"
+    ],
+    "senses": [
+      {
+        "meaning": "الوعاء البتعمل فيهو القهوة.",
+        "example": "ختّيت الجَبَنة على الفحم.",
+        "usage": "النطق «جَبَنة»، والكلام عن تحضير القهوة."
+      },
+      {
+        "meaning": "القهوة البتتعمل في الجَبَنة.",
+        "example": "تعالوا نشرب جَبَنة بعد الغدا.",
+        "usage": "فعل الشرب بيوضّح المقصود."
+      },
+      {
+        "meaning": "الجِبنة البناكلها.",
+        "example": "أدّيني سندوتش جِبنة بالطماطم.",
+        "usage": "الكتابة من غير حركات واحدة، الأكل بفرّق المعنى."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "توب",
+    "aliases": [
+      "توب سوداني",
+      "toub",
+      "toob"
+    ],
+    "senses": [
+      {
+        "meaning": "قطعة قماش طويلة المرأة بتلفّها حول جسمها وفوق راسها.",
+        "example": "أمي لبست التوب الأبيض ومشت المناسبة.",
+        "usage": "في الكلام عن اللبس السوداني."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  },
+  {
+    "expression": "كديس",
+    "aliases": [
+      "كديسة",
+      "kadees",
+      "kadis"
+    ],
+    "senses": [
+      {
+        "meaning": "القطّ.",
+        "example": "في كديس نايم تحت العربية.",
+        "usage": "للأنثى بتقول «كديسة»."
+      }
+    ],
+    "sources": [
+      "https://www.phil.muni.cz/linguistica/dickins/"
+    ]
+  }
+]

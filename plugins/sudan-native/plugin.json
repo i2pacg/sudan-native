@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sudan-native",
+  "version": "1.0.0",
+  "author": { "name": "Ibrahim Omer", "url": "https://ibrahimomer.net" },
+  "homepage": "https://sudan-native.ibrahimomer.net/",
+  "description": "Your assistant speaks Sudanese Arabic the way we do. It can also sum up a long answer in a few words of Sudanese (من الاخر).",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sudan Native",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "shortDescription": "Chat in Sudanese Arabic",
+        "longDescription": "Your assistant speaks Sudanese Arabic the way we do. It can also sum up a long answer in a few words of Sudanese (من الاخر).",
+        "category": "Communication",
+        "developerName": "Ibrahim Omer",
+        "websiteURL": "https://sudan-native.ibrahimomer.net/",
+        "supportURL": "https://ibrahimomer.net/about",
+        "privacyPolicyURL": "https://sudan-native.ibrahimomer.net/privacy",
+        "termsOfServiceURL": "https://sudan-native.ibrahimomer.net/terms"
+      },
+      "publication": {
+        "release_notes": "Sudanese Arabic conversation, mixed-language writing and optional Sudanese takeaways. For noncommercial use only, including use of results."
+      }
+    }
+  }
+}

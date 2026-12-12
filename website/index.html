@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudan Native | Sudanese Arabic for ChatGPT and Claude</title>
+  <meta name="description" content="Talk to ChatGPT and Claude in Sudanese Arabic. Switch between Sudanese and English, write in Arabic or Latin letters, and get a short takeaway when you need one.">
+  <meta name="author" content="Ibrahim Omer">
+  <meta name="theme-color" content="#fffcf8">
+  <link rel="canonical" href="https://sudan-native.ibrahimomer.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sudan Native">
+  <meta property="og:title" content="Sudan Native | Sudanese Arabic for ChatGPT and Claude">
+  <meta property="og:description" content="Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to Sudanese, or use both in the same sentence.">
+  <meta property="og:url" content="https://sudan-native.ibrahimomer.net/">
+  <meta property="og:image" content="https://ibrahimomer.net/storage/media/37/native-wide-conversation.png">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Two conversations in Sudanese Arabic, one about editing an English sentence and one about welcoming guests.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sudan Native">
+  <meta name="twitter:description" content="Sudanese Arabic for ChatGPT and Claude.">
+  <meta name="twitter:image" content="https://ibrahimomer.net/storage/media/37/native-wide-conversation.png">
+  <meta name="twitter:image:alt" content="Two phone chats in Sudanese Arabic using both Arabic and Latin letters.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Sudan Native",
+    "url": "https://sudan-native.ibrahimomer.net/",
+    "applicationCategory": "CommunicationApplication",
+    "description": "Sudanese Arabic conversation, writing and optional takeaways for ChatGPT and Claude.",
+    "inLanguage": ["ar-SD", "en"],
+    "image": "https://ibrahimomer.net/storage/media/37/native-wide-conversation.png",
+    "author": {"@type": "Person", "name": "Ibrahim Omer", "url": "https://ibrahimomer.net/"},
+    "license": "https://sudan-native.ibrahimomer.net/terms"
+  }
+  </script>
+  <link rel="stylesheet" href="/fonts.css">
+  <link rel="icon" href="/mark.svg">
+  <style>
+    * { box-sizing: border-box }
+    :root {
+      --ink: #241d18;
+      --copper: #a34220;
+      --line: #39261a30;
+      font: 16px/1.55 Montserrat, Cairo, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: #fffcf8;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      background:
+        linear-gradient(110deg, #fff 0%, #fffcf8 43%, transparent 74%),
+        linear-gradient(145deg, transparent 48%, #a64c2024 52%, transparent 62%, #85300c1c 68%, transparent 85%),
+        radial-gradient(ellipse at 100% 76%, #d99567, #f3d3b3 38%, #fff 73%);
+    }
+    body:dir(rtl) { background: linear-gradient(110deg,#e4a880,#f6ddc2 30%,#fffcf8 72%,#fff) }
+    button, a { color: inherit; font: inherit; cursor: pointer; touch-action: manipulation }
+    button { border: 0; background: none; padding: 0 }
+    a { text-decoration: none }
+    button:hover, a:hover { color: var(--copper) }
+    :focus-visible { outline: 2px solid var(--copper); outline-offset: 4px }
+    [lang="ar"] { line-height: 1.65 }
+    html[lang="en"] .ar, html[lang="ar"] .en, .thread[hidden] { display: none }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 0 5vw;
+      min-height: clamp(56px,9svh,92px);
+      font-size: .9rem;
+      font-weight: 500;
+    }
+    header a { font-weight: 600; letter-spacing: -.02em }
+    header a span { display: inline-block; margin-inline-start: .25em; color: var(--copper) }
+    #language { padding: 5px 17px; border: 1px solid #52351e50; border-radius: 30px; font-size: 1rem }
+    main {
+      width: min(86vw,1180px);
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.12fr 1fr;
+      align-items: center;
+      gap: 3vw;
+    }
+    h1 {
+      margin: 0 0 .33em;
+      font-size: min(7vw,11svh,99px);
+      line-height: 1.12;
+      font-weight: 400;
+      letter-spacing: -.06em;
+      white-space: nowrap;
+    }
+    h1 strong { color: var(--copper); font-weight: 700; letter-spacing: -.035em }
+    html[lang="ar"] h1 { text-align: right }
+    .intro p { margin: 0; max-width: 23em; font-size: clamp(18px,1.6vw,24px); color: #4d4036; text-wrap: pretty }
+    .intro p.ar { font-size: clamp(20px,1.8vw,27px); max-width: 20em }
+    .mark {
+      width: clamp(100px,min(13vw,17svh),190px);
+      margin-inline-start: -1.4vw;
+      margin-bottom: 1svh;
+    }
+    .mark img { display: block; width: 100%; height: auto }
+    .availability { margin-top: clamp(24px,6vh,66px); font-size: .94rem; color: #685446 }
+    .platforms { display: flex; align-items: center; gap: 20px; margin-top: 8px; color: var(--ink); width: max-content }
+    .platforms strong { font-size: 26px; line-height: 1.1; font-weight: 600; letter-spacing: -.04em }
+    .platforms strong + strong { border-left: 1px solid var(--line); padding-left: 20px }
+    .demo { position: relative; display: grid; justify-items: center; gap: clamp(18px,3svh,36px); padding-block: 16px }
+    .phone {
+      width: clamp(284px,min(39vw,36svh),390px);
+      aspect-ratio: 1 / 1.88;
+      padding: 4px;
+      border-radius: 15% / 8%;
+      background: linear-gradient(110deg,#261f1a,#c29166 6%,#4a3c32 14%,#e7b18a 49%,#392d21 74%,#b28560 87%,#271e17);
+      box-shadow: 0 1px 0 1px #3c281f, 3px 5px 3px #3b261d70, 14px 24px 36px -10px #50220e6b, 35px 46px 70px -25px #85381955;
+      transform: rotate(4deg);
+    }
+    .screen {
+      height: 100%;
+      border-radius: 14% / 7.5%;
+      border: 6px solid #100f0f;
+      padding: 0 6% 5%;
+      background: linear-gradient(140deg,#302c29,#191818 42%,#201f1e);
+      color: #faf7f0;
+      display: flex;
+      flex-direction: column;
+      font-size: clamp(15px,min(1.5vw,1.86svh),19px);
+      line-height: 1.42;
+      touch-action: pan-y;
+    }
+    .status { display: flex; align-items: center; justify-content: space-between; padding: 5% 4%; font-size: .75em; font-weight: 600 }
+    .status::before { content: ""; position: absolute; top: 3%; left: 36%; width: 28%; height: 4%; border-radius: 3em; background: #090909 }
+    .battery { display: block; border: 1px solid #bbb; width: 1.65em; height: .8em; border-radius: 3px; background: #fff; box-shadow: inset 0 0 0 1px #222 }
+    .screen [aria-live] { margin-block: auto }
+    .thread { display: flex; flex-direction: column; gap: .95em; text-align: start }
+    .thread p { margin: 0 }
+    .thread [lang="ar"] { font-size: 1.13em }
+    .thread small { display: block; color: #d4c7bd }
+    .thread small[lang="ar"] { font-size: .95em }
+    .ask { align-self: end; background: #3b3836; padding: .65em .95em; border-radius: 1.2em 1.2em .2em 1.2em; max-width: 94% }
+    .thread strong { color: #ffb78b; display: block; font-size: 1.23em; margin-bottom: .25em }
+    .compose { height: 8%; margin-top: 4%; border: 1px solid #ffffff20; background: #ffffff08; border-radius: 35px; display: flex; align-items: center; justify-content: space-between; padding: 0 6%; color: #eee; font-size: 1.5em }
+    .wave { display: flex; gap: 3px; align-items: center }
+    .wave i { height: 8px; width: 2px; background: currentColor; border-radius: 4px }
+    .wave i:nth-child(even) { height: 15px }
+    .wave i:nth-child(3) { height: 21px }
+    .examples { display: flex; align-items: center; justify-content: center; gap: clamp(12px,1.6vw,24px) }
+    .examples button { min-height: 42px; font-weight: 500; font-size: .92rem; border-bottom: 2px solid transparent }
+    .examples button[aria-pressed="true"] { color: #762c12; border-color: currentColor }
+    footer { border-top: 1px solid var(--line); color: #55483d }
+    footer nav { display: flex; gap: clamp(16px,2.5vw,38px) }
+    footer a, footer button { padding-block: 10px }
+    @media (prefers-reduced-motion: no-preference) {
+      .thread p { animation: reveal .32s ease-out backwards }
+      .thread p:nth-child(2) { animation-delay: .18s }
+      .thread p:nth-child(3) { animation-delay: .36s }
+      .thread p:nth-child(4) { animation-delay: .54s }
+      @keyframes reveal { from { opacity: 0; transform: translateY(6px) } }
+    }
+    @media (min-width: 761px) and (max-height: 750px), (max-height: 540px) and (orientation: landscape) {
+      main { width: 88vw; grid-template-columns: 1fr 1fr }
+      h1 { font-size: min(6.9vw,11svh,99px) }
+      .demo { gap: 8px; padding: 6px 0 }
+      .phone { width: clamp(275px,41svh,310px); aspect-ratio: auto; transform: rotate(3deg); border-radius: 36px }
+      .screen { min-height: clamp(268px,66svh,490px); padding: 5%; border-radius: 32px; font-size: clamp(13px,2.2svh,16px) }
+      .thread { gap: .7em }
+      .status,.compose { display: none }
+      .intro p { font-size: clamp(17px,1.6vw,22px) }
+      .availability { margin-top: 30px }
+    }
+    @media (min-width: 761px) and (min-height: 650px) and (max-height: 750px) {
+      .status { display: flex; padding-top: 0 }
+      .compose { display: flex; min-height: 34px }
+    }
+    @media (min-width: 761px) and (max-width: 950px) {
+      h1 { font-size: 6.2vw }
+      .phone { width: min(35vw,32svh); min-width: 268px }
+    }
+    @media (max-width: 760px) and (orientation: portrait), (max-width: 760px) and (min-height: 541px) {
+      body, body:dir(rtl) { background: linear-gradient(165deg,#fff,#fffcf8 30%,#f6dfc6 78%,#e6b28f) }
+      header,footer { min-height: 50px; font-size: .82rem }
+      #language { font-size: .92rem; padding: 2px 14px }
+      main { grid-template-columns: 1fr; gap: clamp(14px,3svh,32px); text-align: center; width: 90vw; padding-block: 8px }
+      h1,html[lang="ar"] h1 { font-size: min(13.1vw,7.8svh,78px); text-align: center; margin-bottom: 12px }
+      .intro p,.intro p.ar { margin: auto; font-size: clamp(16px,2.16svh,21px); line-height: 1.45; text-wrap: balance }
+      .availability { margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: .8rem }
+      .platforms { gap: 10px; margin-top: 0 }
+      .platforms strong { font-size: 18px }
+      .platforms strong + strong { padding-left: 10px }
+      .demo { padding: 0; gap: 5px }
+      .phone { width: min(100%,430px); aspect-ratio: auto; padding: 0; background: none; border-radius: 24px; transform: none; box-shadow: 0 15px 30px -14px #522a1766 }
+      .screen { min-height: clamp(240px,39svh,398px); padding: clamp(14px,2.4svh,25px); border: none; border-radius: inherit; text-align: start; font-size: clamp(14px,1.94svh,18px) }
+      .thread { gap: .68em }
+      .thread [lang="ar"] { line-height: 1.45 }
+      .status,.compose { display: none }
+      .examples { gap: clamp(12px,4vw,22px) }
+      footer { justify-content: center }
+      footer > span { display: none }
+      footer nav { gap: 32px }
+    }
+    @media (max-width: 760px) and (max-height: 710px) and (orientation: portrait) {
+      header, footer { min-height: 40px }
+      main { padding: 0; gap: 10px }
+      .intro p,.intro p.ar { font-size: 15px; line-height: 1.35 }
+      h1,html[lang="ar"] h1 { font-size: min(13vw,7.5svh); margin-bottom: 8px }
+      .availability { margin-top: 9px }
+      .screen { padding: 13px; min-height: 38svh; font-size: 14px }
+      .thread { gap: .5em }
+      .thread [lang="ar"] { line-height: 1.4 }
+      .examples button { min-height: 36px }
+    }
+    @media (max-height: 540px) and (orientation: landscape) {
+      header,footer { min-height: 36px; font-size: .78rem }
+      main { width: 91vw; gap: 3vw }
+      .phone { width: 43vw; transform: none; border-radius: 22px }
+      .screen { padding: 12px; min-height: 185px; border: none; font-size: 12px; border-radius: 19px }
+      .thread { gap: .42em }
+      .thread [lang="ar"] { line-height: 1.35 }
+      .examples button { min-height: 32px; font-size: .82rem }
+      .intro p,.intro p.ar { font-size: 15px }
+      .platforms strong,.platforms strong + strong { font-size: 19px }
+      .availability { font-size: .8rem; margin-top: 10px }
+    }
+    @media (orientation: landscape) and (max-height: 365px) {
+      .demo { padding: 0; gap: 0 }
+      .screen { padding: 9px; line-height: 1.25 }
+      .ask { padding: .4em .65em }
+      .thread { gap: .32em }
+      .thread [lang="ar"] { line-height: 1.25 }
+      .intro p,.intro p.ar { line-height: 1.35 }
+      .examples button { min-height: 29px }
+      #language, footer a, footer button { padding-block: 2px }
+    }
+    @media (max-width: 760px), (max-height: 540px) {
+      .mark { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: clamp(42px,8svh,72px); margin: 0 }
+      header { min-height: clamp(48px,8svh,72px) }
+    }
+    @media (max-height: 365px) {
+      .mark { top: 3px; width: 30px }
+      header { min-height: 36px }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://ibrahimomer.net/" dir="ltr">Ibrahim Omer <span aria-hidden="true">↗</span></a>
+    <button id="language" type="button"><span class="en" lang="ar">العربية</span><span class="ar" lang="en">English</span></button>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="name">
+      <div class="mark" aria-hidden="true">
+        <img src="/mark.svg" width="1024" height="1024" alt="">
+      </div>
+      <h1 id="name" lang="en" dir="ltr" aria-label="Sudan Native">sudan<strong>NATIVE</strong></h1>
+      <p class="en">Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to Sudanese, or use both in the same sentence.</p>
+      <p class="ar">مساعدك بفهمك وبردّ عليك بالسوداني. ممكن تبدأ بالإنجليزي وتكمّل بالسوداني، حتى في نفس الجملة.</p>
+      <div class="availability">
+        <span class="en">Coming soon to</span><span class="ar">قريباً في</span>
+        <div class="platforms" dir="ltr" lang="en"><strong>ChatGPT</strong><strong>Claude</strong></div>
+      </div>
+    </section>
+    <section class="demo" aria-label="Conversation examples" dir="ltr">
+      <div class="phone">
+        <div class="screen">
+          <div class="status" aria-hidden="true">9:41 <span class="battery"></span></div>
+          <div aria-live="polite" aria-atomic="true">
+            <article id="editing" class="thread">
+              <p class="ask" lang="en">It was on a Friday morning that the first rain finally fell in Khartoum.</p>
+              <p class="ask" lang="ar" dir="rtl">ممكن نختصر <bdi dir="rtl">الـ&nbsp;<bdi lang="en" dir="ltr">intro</bdi></bdi> شوية؟</p>
+              <p lang="ar" dir="rtl">أيوة، خلّينا نبدأ بالمطرة طوالي.</p>
+              <p lang="en">Khartoum’s first rain fell on a Friday morning.</p>
+            </article>
+            <article id="franco" class="thread" hidden>
+              <p class="ask">3andi 10 dagayig w el nas jayen. A3mil shino?</p>
+              <p lang="ar" dir="rtl">أول حاجة ختّ الموية في النار. عندك شنو في البيت؟</p>
+              <p class="ask">Shai, laban w baskawit.</p>
+              <p lang="ar" dir="rtl">اعمل شاي بي لبن ورصّ البسكويت في صحن. العشرة دقايق بتكفيك.</p>
+            </article>
+            <article id="mail" class="thread" hidden>
+              <p class="ask" lang="ar" dir="rtl">من الآخر، آخر اتنين إيميلات جوني فيهم شنو؟</p>
+              <p><small class="en" lang="en">With Gmail connected</small><small class="ar" dir="rtl" lang="ar">بعد ربط <bdi>Gmail</bdi></small></p>
+              <p lang="ar" dir="rtl"><strong>من الاخر</strong>آمنة رسّلت ليك صور الرحلة، ولو داير النسخ الأصلية كلّمها.</p>
+              <p lang="ar" dir="rtl">وكتبك جاهزة في مطبعة النيل، استلمها بكرة من ٩ لحدي ٣.</p>
+            </article>
+          </div>
+          <div class="compose" aria-hidden="true">+<span class="wave"><i></i><i></i><i></i><i></i><i></i></span></div>
+        </div>
+      </div>
+      <div class="examples">
+        <button type="button" aria-controls="editing" aria-pressed="true"><span class="en">Conversation</span><span class="ar" lang="ar">محادثة</span></button>
+        <button type="button" aria-controls="franco" aria-pressed="false"><span class="en">Latin letters</span><span class="ar" lang="ar">فرانكو</span></button>
+        <button type="button" aria-controls="mail" aria-pressed="false" lang="ar">من الآخر</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span><span class="en">For noncommercial use</span><span class="ar">للاستخدام غير التجاري</span></span>
+    <nav>
+      <a class="en" href="/privacy">Privacy</a>
+      <a class="ar" href="/ar/privacy">الخصوصية</a>
+      <a class="en" href="/terms">Terms</a>
+      <a class="ar" href="/ar/terms">الشروط</a>
+      <a href="https://ibrahimomer.net/about"><span class="en">Support</span><span class="ar">الدعم</span></a>
+    </nav>
+  </footer>
+  <script>
+    const root = document.documentElement;
+    const demo = document.querySelector('.demo');
+    function setLanguage(arabic) {
+      root.lang = arabic ? 'ar' : 'en';
+      root.dir = arabic ? 'rtl' : 'ltr';
+      demo.setAttribute('aria-label', arabic ? 'أمثلة للمحادثة' : 'Conversation examples');
+    }
+    setLanguage(location.pathname === '/ar');
+    document.getElementById('language').onclick = () => {
+      const arabic = root.lang === 'en';
+      setLanguage(arabic);
+      history.replaceState(null, '', arabic ? '/ar' : '/');
+    };
+
+    const examples = [...document.querySelectorAll('.examples button')];
+    function selectExample(selected) {
+      for (const button of examples) {
+        button.setAttribute('aria-pressed', button === selected);
+        document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected;
+      }
+    }
+    for (const button of examples) button.onclick = () => selectExample(button);
+
+    const screenArea = document.querySelector('.screen');
+    let touchStart;
+    screenArea.addEventListener('touchstart', event => {
+      touchStart = event.touches[0].clientX;
+    }, { passive: true });
+    screenArea.addEventListener('touchend', event => {
+      const distance = touchStart - event.changedTouches[0].clientX;
+      if (Math.abs(distance) < 50) return;
+      const active = examples.findIndex(button => button.getAttribute('aria-pressed') === 'true');
+      selectExample(examples[(active + Math.sign(distance) + examples.length) % examples.length]);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+RewriteEngine On
+
+RewriteRule ^((?:ar/)?(?:privacy|terms))(?:/|\.html)$ /$1 [R=301,L,QSD]
+RewriteCond %{QUERY_STRING} !^$
+RewriteRule ^((?:ar/)?(?:privacy|terms)|ar)?$ /$1 [R=301,L,QSD]
+RewriteRule ^ar$ index.html [L]
+RewriteRule ^(?:ar/)?(?:privacy|terms)$ policy.php [L]

@@ -1,0 +1,13 @@
+{
+  "name": "sudan-native",
+  "owner": { "name": "Ibrahim Omer" },
+  "description": "Sudanese Arabic for everyday conversation.",
+  "plugins": [
+    {
+      "name": "sudan-native",
+      "displayName": "Sudan Native",
+      "source": "./plugins/sudan-native",
+      "description": "Your assistant speaks Sudanese Arabic the way we do. It can also sum up a long answer in a few words of Sudanese (من الاخر)."
+    }
+  ]
+}
