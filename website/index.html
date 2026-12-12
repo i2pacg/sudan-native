@@ -105,10 +105,12 @@
       margin-bottom: 1svh;
     }
     .mark img { display: block; width: 100%; height: auto }
-    .availability { margin-top: clamp(24px,6vh,66px); font-size: .94rem; color: #685446 }
-    .platforms { display: flex; align-items: center; gap: 20px; margin-top: 8px; color: var(--ink); width: max-content }
-    .platforms strong { font-size: 26px; line-height: 1.1; font-weight: 600; letter-spacing: -.04em }
-    .platforms strong + strong { border-left: 1px solid var(--line); padding-left: 20px }
+    .availability { display: flex; align-items: center; gap: 26px; margin-top: clamp(24px,6vh,66px) }
+    .availability a { display: inline-flex; align-items: center; gap: .65em; min-height: 52px; padding: 8px 24px; border-radius: 30px; background: var(--copper); color: white; font-weight: 600; white-space: nowrap }
+    .availability a:hover { background: #813318 }
+    .availability svg { width: 1em; height: 1em }
+    .pending { display: grid; gap: 3px; text-align: center; color: #685446; line-height: 1.3; font-size: .82rem }
+    .pending strong { font-size: 1.08rem; font-weight: 600; letter-spacing: -.03em }
     .demo { position: relative; display: grid; justify-items: center; gap: clamp(18px,3svh,36px); padding-block: 16px }
     .phone {
       width: clamp(284px,min(39vw,36svh),390px);
@@ -187,10 +189,10 @@
       main { grid-template-columns: 1fr; gap: clamp(14px,3svh,32px); text-align: center; width: 90vw; padding-block: 8px }
       h1,html[lang="ar"] h1 { font-size: min(13.1vw,7.8svh,78px); text-align: center; margin-bottom: 12px }
       .intro p,.intro p.ar { margin: auto; font-size: clamp(16px,2.16svh,21px); line-height: 1.45; text-wrap: balance }
-      .availability { margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: .8rem }
-      .platforms { gap: 10px; margin-top: 0 }
-      .platforms strong { font-size: 18px }
-      .platforms strong + strong { padding-left: 10px }
+      .availability { margin-top: 12px; justify-content: center; gap: 20px }
+      .availability a { min-height: 44px; padding: 6px 16px; font-size: .9rem }
+      .pending { font-size: .74rem }
+      .pending strong { font-size: .95rem }
       .demo { padding: 0; gap: 5px }
       .phone { width: min(100%,430px); aspect-ratio: auto; padding: 0; background: none; border-radius: 24px; transform: none; box-shadow: 0 15px 30px -14px #522a1766 }
       .screen { min-height: clamp(240px,39svh,398px); padding: clamp(14px,2.4svh,25px); border: none; border-radius: inherit; text-align: start; font-size: clamp(14px,1.94svh,18px) }
@@ -208,7 +210,7 @@
       .intro p,.intro p.ar { font-size: 15px; line-height: 1.35 }
       h1,html[lang="ar"] h1 { font-size: min(13vw,7.5svh); margin-bottom: 8px }
       .availability { margin-top: 9px }
-      .screen { padding: 13px; min-height: 38svh; font-size: 14px }
+      .screen { padding: 8px 13px; min-height: 38svh; font-size: 14px }
       .thread { gap: .5em }
       .thread [lang="ar"] { line-height: 1.4 }
       .examples button { min-height: 36px }
@@ -222,8 +224,10 @@
       .thread [lang="ar"] { line-height: 1.35 }
       .examples button { min-height: 32px; font-size: .82rem }
       .intro p,.intro p.ar { font-size: 15px }
-      .platforms strong,.platforms strong + strong { font-size: 19px }
-      .availability { font-size: .8rem; margin-top: 10px }
+      .availability { font-size: .8rem; margin-top: 10px; gap: 14px }
+      .availability a { min-height: 40px; padding: 6px 12px }
+      .pending { font-size: .72rem }
+      .pending strong { font-size: .9rem }
     }
     @media (orientation: landscape) and (max-height: 365px) {
       .demo { padding: 0; gap: 0 }
@@ -259,8 +263,11 @@
       <p class="en">Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to Sudanese, or use both in the same sentence.</p>
       <p class="ar">مساعدك بفهمك وبردّ عليك بالسوداني. ممكن تبدأ بالإنجليزي وتكمّل بالسوداني، حتى في نفس الجملة.</p>
       <div class="availability">
-        <span class="en">Coming soon to</span><span class="ar">قريباً في</span>
-        <div class="platforms" dir="ltr" lang="en"><strong>ChatGPT</strong><strong>Claude</strong></div>
+        <a href="https://claude.ai/customize/plugins/id/3a3d3989-667f-41c6-93c8-7034b653cf71%40anthropic-plugin-directory">
+          <span class="en">Open in Claude</span><span class="ar">افتح في <bdi lang="en">Claude</bdi></span>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>
+        </a>
+        <span class="pending"><strong lang="en">ChatGPT</strong><span class="en">Coming soon</span><span class="ar">قريباً</span></span>
       </div>
     </section>
     <section class="demo" aria-label="Conversation examples" dir="ltr">
