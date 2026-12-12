@@ -2,7 +2,7 @@
 
 Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to Sudanese, or use both in the same sentence.
 
-[sudan-native.ibrahimomer.net](https://sudan-native.ibrahimomer.net/)
+[Website](https://sudan-native.ibrahimomer.net/) · [Documentation](https://github.com/i2pacg/sudan-native) · [Support](https://ibrahimomer.net/about)
 
 ## Install
 

@@ -4,11 +4,6 @@
   "version": "1.0.0",
   "homepage": "https://sudan-native.ibrahimomer.net/",
   "repository": "https://github.com/i2pacg/sudan-native",
-  "documentationUrl": "https://github.com/i2pacg/sudan-native",
-  "supportUrl": "https://ibrahimomer.net/about",
-  "privacyPolicyUrl": "https://sudan-native.ibrahimomer.net/privacy",
-  "termsOfServiceUrl": "https://sudan-native.ibrahimomer.net/terms",
-  "icon": "./.claude-plugin/icon.png",
   "author": { "name": "Ibrahim Omer", "url": "https://ibrahimomer.net" },
   "description": "Your assistant speaks Sudanese Arabic the way we do. It can also sum up a long answer in a few words of Sudanese (من الاخر)."
 }
