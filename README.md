@@ -20,6 +20,16 @@ Ask what «ساي» means in «زعلت ساي» and how it changes in «دي ق
 
 Your assistant may connect to the dictionary at startup. For a lookup, it sends just the word or phrase. The dictionary keeps no search history. You can disconnect it and keep chatting in Sudanese. See [privacy](https://sudan-native.ibrahimomer.net/privacy) for connection logs.
 
+## Just the dictionary
+
+To look up words without the plugin, add a custom connector in Claude with this address. There is nothing to sign in to.
+
+```text
+https://sudan-native.ibrahimomer.net/mcp
+```
+
+Then ask, for example, "What does «خشمو خفيف» mean in Sudanese Arabic?" If a word in Latin letters isn't found, try it in Arabic letters. The [dictionary guide](https://sudan-native.ibrahimomer.net/dictionary) has each step. The plugin already includes the dictionary.
+
 For noncommercial use only, including what you make with it.
 
 Made by [Ibrahim Omer](https://ibrahimomer.net).
