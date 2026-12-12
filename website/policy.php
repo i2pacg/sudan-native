@@ -1,13 +1,17 @@
 <?php
 $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
-if (!preg_match('~^/(ar/)?(privacy|terms)$~', $path, $route)) {
+if (!preg_match('~^/(ar/)?(privacy|terms|dictionary)$~', $path, $route)) {
     http_response_code(404);
     exit;
 }
 $arabic = $route[1] !== '';
-$policy = $route[2];
-$privacy = $policy === 'privacy';
-$title = $privacy ? ($arabic ? 'الخصوصية' : 'Privacy') : ($arabic ? 'شروط الاستخدام' : 'Terms of use');
+$page = $route[2];
+$privacy = $page === 'privacy';
+$title = match ($page) {
+    'privacy' => $arabic ? 'الخصوصية' : 'Privacy',
+    'terms' => $arabic ? 'شروط الاستخدام' : 'Terms of use',
+    'dictionary' => $arabic ? 'قاموس سودان نيتف' : 'Sudan Native Dictionary',
+};
 $site = 'https://sudan-native.ibrahimomer.net';
 ?>
 <!doctype html>
@@ -19,8 +23,11 @@ $site = 'https://sudan-native.ibrahimomer.net';
   <meta name="author" content="Ibrahim Omer">
   <meta name="theme-color" content="#fffcf8">
   <link rel="canonical" href="<?= $site . $path ?>">
-  <link rel="alternate" hreflang="en" href="<?= $site ?>/<?= $policy ?>">
-  <link rel="alternate" hreflang="ar" href="<?= $site ?>/ar/<?= $policy ?>">
+  <link rel="alternate" hreflang="en" href="<?= $site ?>/<?= $page ?>">
+  <link rel="alternate" hreflang="ar" href="<?= $site ?>/ar/<?= $page ?>">
+  <?php if ($page === 'dictionary'): ?>
+  <meta name="description" content="<?= $arabic ? 'اربط قاموس سودان نيتف بي Claude واسأل عن معاني الكلمات والتعابير السودانية وكيف بنستعملها في الونسة.' : 'Add Sudan Native Dictionary to Claude and look up everyday Sudanese Arabic words and sayings with examples.' ?>">
+  <?php endif ?>
   <link rel="icon" href="/mark.svg">
   <link rel="stylesheet" href="/fonts.css">
   <style>
@@ -39,6 +46,14 @@ $site = 'https://sudan-native.ibrahimomer.net';
     html[lang="ar"] h1 { letter-spacing: normal; line-height: 1.5 }
     main:lang(ar) { font-size: 1.15rem; line-height: 1.9 }
     p { margin: 1.2em 0 }
+    h2 { margin: 1.6em 0 .5em; color: #953b1c; font-size: 1.25em }
+    ol, ul { padding-inline-start: 1.45em; margin-block: .6em }
+    li { padding-inline-start: .3em; margin-block: .5em }
+    li::marker { color: #953b1c; font-weight: 600 }
+    code { display: block; margin-top: .5em; padding: .65em .8em; color: #39261a; background: #f5ebe1; border-radius: .55em; font: 500 clamp(.75rem,3.45vw,.95rem)/1.6 Montserrat,sans-serif; letter-spacing: -.02em; overflow-wrap: anywhere; user-select: all }
+    @media (max-width: 355px) {
+      ol { padding: 0; list-style-position: inside }
+    }
   </style>
 </head>
 <body>
@@ -47,14 +62,54 @@ $site = 'https://sudan-native.ibrahimomer.net';
       <img src="/mark.svg" width="44" height="44" alt=""><span>sudan<strong>NATIVE</strong></span>
     </a>
     <?php if ($arabic): ?>
-    <a class="language" lang="en" href="/<?= $policy ?>">English</a>
+    <a class="language" lang="en" href="/<?= $page ?>">English</a>
     <?php else: ?>
-    <a class="language" lang="ar" href="/ar/<?= $policy ?>">العربية</a>
+    <a class="language" lang="ar" href="/ar/<?= $page ?>">العربية</a>
     <?php endif ?>
   </header>
   <main>
     <h1><?= $title ?></h1>
-    <?php if ($privacy && $arabic): ?>
+    <?php if ($page === 'dictionary' && $arabic): ?>
+    <p>لمّينا في القاموس الصغير دا كلمات وتعابير من ونستنا اليومية. اسأل <bdi>Claude</bdi> عن كلمة، بوريك معناها وكيف بنستعملها في جملة.</p>
+    <p>لو عندك إضافة <bdi>Sudan Native</bdi>، القاموس معاها. ما محتاج تضيفو تاني.</p>
+    <h2>تضيفو في <bdi>Claude</bdi> كيف؟</h2>
+    <ol>
+      <li>افتح <bdi>Plugins</bdi> واضغط على <bdi>Add</bdi>. لو ما لقيتو، افتح <bdi>Customize</bdi> واختار <bdi>Connectors</bdi>، بعد داك <bdi>Add</bdi>.</li>
+      <li>اختار <bdi>Add custom connector</bdi>.</li>
+      <li>انسخ الرابط دا وألصقو، بعد داك اضغط على <bdi>Continue</bdi>.
+        <code dir="ltr"><?= $site ?>/mcp</code>
+      </li>
+      <li>اتأكّد إنو الخيار المحدّد هو <bdi>No sign-in</bdi> واضغط على <bdi>Add</bdi>.</li>
+    </ol>
+    <p>القاموس ذاتو ما بحتاج حساب ولا تسجيل دخول.</p>
+    <h2>جرّب اسأل</h2>
+    <ul>
+      <li>بالسوداني، «خشمو خفيف» معناها شنو؟</li>
+      <li>«ساي» عندها كم معنى؟ ورّيني مثال لكل واحد.</li>
+      <li>بالسوداني بنستعمل كلمة «<bdi>sakit</bdi>» كيف في جملة؟</li>
+    </ul>
+    <p>لو كتبت الكلمة بالفرانكو وما لقيتها، جرّب اكتبها بالعربي. في كلمات مكتوبة بالعربي بس، وممكن الكلمة البتفتّش عليها لسه ما دخلت القاموس.</p>
+    <?php elseif ($page === 'dictionary'): ?>
+    <p>This small dictionary covers everyday Sudanese Arabic words and sayings. Ask Claude about an expression to get its meaning and an example of how people use it.</p>
+    <p>Already have the <strong>Sudan Native</strong> plugin? The dictionary is included.</p>
+    <h2>How to add it in Claude</h2>
+    <ol>
+      <li>Open <b>Plugins</b> and select <b>Add</b>. If you don’t see it, try <b>Customize → Connectors</b>.</li>
+      <li>Choose <b>Add custom connector</b>.</li>
+      <li>Paste this URL and select <b>Continue</b>.
+        <code dir="ltr"><?= $site ?>/mcp</code>
+      </li>
+      <li>Check that <b>No sign-in</b> is selected, then choose <b>Add</b>.</li>
+    </ol>
+    <p>The dictionary needs no separate account or sign-in.</p>
+    <h2>Try asking Claude</h2>
+    <ul>
+      <li>What does «<bdi lang="ar">خشمو خفيف</bdi>» mean in Sudanese Arabic?</li>
+      <li>What are the different meanings of «<bdi lang="ar">ساي</bdi>» in Sudanese Arabic?</li>
+      <li>How do Sudanese people use the word "sakit" in a sentence?</li>
+    </ul>
+    <p>If a word doesn’t come up, try writing it in Arabic letters. Some entries only have an Arabic spelling, and the word may still be missing from the dictionary.</p>
+    <?php elseif ($privacy && $arabic): ?>
     <p>أول ما تفتح المساعد، ممكن يتصل بقاموس إبراهيم عمر في الموقع دا، حتى قبل ما تسأل. الاتصال براهو ما برسل أي كلمة للبحث.</p>
     <p>لما تسأل عن معنى كلمة أو تعبير، المساعد برسل للقاموس الكلمة أو التعبير بس عشان يجيب المعنى وأمثلة. خلّي بياناتك الشخصية برّة البحث. القاموس بستخدم الكلمة في الذاكرة لحدي ما يرد، وبعد داك ما بحتفظ بيها. ما في حسابات ولا سجل بحث ولا تتبّع للاستخدام.</p>
     <p>شركة الاستضافة ممكن تسجّل وقت الاتصال وحالة الرد وعنوان <bdi>IP</bdi> بتاع جهازك أو خادم المساعد، حسب الاتصال جا من وين. الشركة هي البتحدّد مدّة حفظ السجلات دي. كلمات البحث ما بتظهر في الرابط.</p>

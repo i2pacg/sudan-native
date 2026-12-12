@@ -202,7 +202,7 @@
       .examples { gap: clamp(12px,4vw,22px) }
       footer { justify-content: center }
       footer > span { display: none }
-      footer nav { gap: 32px }
+      footer nav { gap: clamp(12px, 4vw, 24px) }
     }
     @media (max-width: 760px) and (max-height: 710px) and (orientation: portrait) {
       header, footer { min-height: 40px }
@@ -307,6 +307,8 @@
   <footer>
     <span><span class="en">For noncommercial use</span><span class="ar">للاستخدام غير التجاري</span></span>
     <nav>
+      <a class="en" href="/dictionary">Dictionary</a>
+      <a class="ar" href="/ar/dictionary">القاموس</a>
       <a class="en" href="/privacy">Privacy</a>
       <a class="ar" href="/ar/privacy">الخصوصية</a>
       <a class="en" href="/terms">Terms</a>

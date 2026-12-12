@@ -1,7 +1,15 @@
 RewriteEngine On
+RewriteRule ^mcp$ mcp/index.php [L]
 
-RewriteRule ^((?:ar/)?(?:privacy|terms))(?:/|\.html)$ /$1 [R=301,L,QSD]
+RewriteRule ^((?:ar/)?(?:privacy|terms|dictionary))(?:/|\.html)$ /$1 [R=301,L,QSD]
 RewriteCond %{QUERY_STRING} !^$
-RewriteRule ^((?:ar/)?(?:privacy|terms)|ar)?$ /$1 [R=301,L,QSD]
+RewriteRule ^((?:ar/)?(?:privacy|terms|dictionary)|ar)?$ /$1 [R=301,L,QSD]
 RewriteRule ^ar$ index.html [L]
-RewriteRule ^(?:ar/)?(?:privacy|terms)$ policy.php [L]
+RewriteRule ^(?:ar/)?(?:privacy|terms|dictionary)$ policy.php [L]
+
+RewriteRule ^demo$ demo.mp4 [L]
+
+<Files "demo.mp4">
+    Header always set X-Robots-Tag "noindex, nofollow, nosnippet"
+    Header always set Content-Disposition "inline"
+</Files>
