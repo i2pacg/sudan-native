@@ -7,6 +7,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent
 PLUGIN = ROOT / "plugins" / "sudan-native"
+CHATGPT = ROOT / "chatgpt"
 DIST = ROOT / "dist"
 
 
@@ -31,11 +32,10 @@ def package_bytes(path):
 
 def build():
     files = {"README.md": PLUGIN / "README.md", "LICENSE": ROOT / "LICENSE"}
-    tracked = check_output(
-        ["git", "ls-files", "-z", "--", "plugin.json", "mcp.json", "assets", "skills"], cwd=PLUGIN
-    )
-    for name in tracked.decode("utf-8").rstrip("\0").split("\0"):
-        files[name] = PLUGIN / name
+    for folder, path in ((CHATGPT, "."), (PLUGIN, "skills")):
+        tracked = check_output(["git", "ls-files", "-z", "--", path], cwd=folder)
+        for name in tracked.decode("utf-8").rstrip("\0").split("\0"):
+            files[name] = folder / name
 
     DIST.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=DIST) as staging:
