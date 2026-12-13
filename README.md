@@ -1,8 +1,15 @@
-![sudanNATIVE. Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to Sudanese, or use both in the same sentence.](media/sudan-native.jpg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/sudan-native.jpg">
+  <img src="media/sudan-native.gif" alt="Sudan Native follows one invitation from Sudanese Arabic to Latin letters and back to English.">
+</picture>
 
-**[See it in action](https://sudan-native.ibrahimomer.net/)** · [Privacy](https://sudan-native.ibrahimomer.net/privacy) · [Terms](https://sudan-native.ibrahimomer.net/terms) · [Support](mailto:i2pacg@gmail.com)
+**[Open in Claude](https://claude.ai/customize/plugins/id/3a3d3989-667f-41c6-93c8-7034b653cf71%40anthropic-plugin-directory)** · [Website](https://sudan-native.ibrahimomer.net/) · [Privacy](https://sudan-native.ibrahimomer.net/privacy) · [Terms](https://sudan-native.ibrahimomer.net/terms) · [Support](mailto:i2pacg@gmail.com)
 
 ## Install
+
+In Claude, choose **Add**. For dictionary lookups, choose **Connect** beside **sudan-native**, keep **No sign-in** selected and choose **Add**.
+
+![Claude setup from Add through Connect, Continue and No sign-in to Connected.](media/setup.gif)
 
 In Claude Code:
 
