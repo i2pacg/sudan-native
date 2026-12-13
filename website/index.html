@@ -50,8 +50,8 @@
     }
     body {
       margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
+      height: 100vh;
+      height: 100svh;
       display: grid;
       grid-template-rows: auto 1fr auto;
       background:
@@ -81,7 +81,8 @@
     #language { padding: 5px 17px; border: 1px solid #52351e50; border-radius: 30px; font-size: 1rem }
     main {
       width: min(86vw,1180px);
-      margin: auto;
+      margin: 0 auto;
+      min-height: 0;
       display: grid;
       grid-template-columns: 1.12fr 1fr;
       align-items: center;
@@ -111,21 +112,10 @@
     .availability svg { width: 1em; height: 1em }
     .pending { display: grid; gap: 3px; text-align: center; color: #685446; line-height: 1.3; font-size: .82rem }
     .pending strong { font-size: 1.08rem; font-weight: 600; letter-spacing: -.03em }
-    .films { display: flex; align-items: center; gap: clamp(16px,2vw,30px); margin-top: 18px }
-    .films button { display: flex; gap: .55em; align-items: center; font-size: .94rem; font-weight: 600; min-height: 44px }
-    .films button::before { content: ""; width: 1.42em; height: 1.42em; border-radius: 50%; background: var(--copper) center / 48% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='white' d='M3 1 11 6 3 11Z'/%3E%3C/svg%3E") }
-    .films button:hover::before { background-color: #813318 }
-    .films time { font-size: .8em; font-weight: 500; color: #715747 }
-    #player { padding: 0; border: 0; background: transparent; color: white; max-width: 100%; max-height: 100dvh; width: min(100%,(100dvh - 72px)*9/16) }
-    #player::backdrop { background: rgb(25 16 10 / 88%); backdrop-filter: blur(10px) }
-    #player form { height: 56px; display: flex; align-items: center; justify-content: space-between; padding-inline: 12px 2px; font-weight: 600 }
-    #player button { display: grid; place-items: center; width: 44px; height: 44px; font-size: 28px; border-radius: 50% }
-    #player button:hover { background: #ffffff26; color: white }
-    #player :focus-visible { outline-color: white; outline-offset: -3px }
-    #player video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: contain; background: var(--ink); border-radius: 16px }
-    body:has(#player[open]) { overflow: hidden }
-    .demo { position: relative; display: grid; justify-items: center; gap: clamp(18px,3svh,36px); padding-block: 16px }
+    .demo { display: grid; justify-items: center; align-self: stretch; grid-template-rows: minmax(0,1fr) auto; min-height: 0; gap: clamp(4px,1.2svh,16px); padding-block: 4px }
     .phone {
+      position: relative;
+      align-self: center;
       width: clamp(284px,min(39vw,36svh),390px);
       aspect-ratio: 1 / 1.88;
       padding: 4px;
@@ -199,11 +189,10 @@
       body, body:dir(rtl) { background: linear-gradient(165deg,#fff,#fffcf8 30%,#f6dfc6 78%,#e6b28f) }
       header,footer { min-height: 50px; font-size: .82rem }
       #language { font-size: .92rem; padding: 2px 14px }
-      main { grid-template-columns: 1fr; gap: clamp(14px,3svh,32px); text-align: center; width: 90vw; padding-block: 8px }
+      main { grid-template-columns: 1fr; grid-template-rows: auto minmax(0,1fr); gap: 8px; text-align: center; width: 90vw }
       h1,html[lang="ar"] h1 { font-size: min(13.1vw,7.8svh,78px); text-align: center; margin-bottom: 12px }
       .intro p,.intro p.ar { margin: auto; font-size: clamp(16px,2.16svh,21px); line-height: 1.45; text-wrap: balance }
       .availability { margin-top: 12px; justify-content: center; gap: 20px }
-      .films { justify-content: center }
       .availability a { min-height: 44px; padding: 6px 16px; font-size: .9rem }
       .pending { font-size: .74rem }
       .pending strong { font-size: .95rem }
@@ -254,9 +243,6 @@
       #language, footer a, footer button { padding-block: 2px }
     }
     @media (max-width: 760px), (max-height: 540px) {
-      .films { margin-top: 4px; gap: 16px }
-      .films button { font-size: .86rem; min-height: 38px }
-      .films time { display: none }
       .mark { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: clamp(42px,8svh,72px); margin: 0 }
       header { min-height: clamp(48px,8svh,72px) }
     }
@@ -269,14 +255,66 @@
       .examples { gap: 10px }
       .examples button { font-size: .84rem }
     }
-    @media (min-width: 761px) and (max-width: 960px), (max-height: 630px) {
-      .films { margin-top: 2px; gap: 14px }
-      .films time { display: none }
-      .films button { font-size: .82rem; min-height: 34px }
-    }
     @media (max-height: 365px) {
       .mark { top: 3px; width: 30px }
       header { min-height: 36px }
+    }
+    .phone:has(.film:not([hidden])) {
+      align-self: center;
+      height: 100%;
+      width: auto;
+      aspect-ratio: 1 / 1.65;
+      min-width: 0;
+      max-width: 100%;
+      max-height: min(740px, 64vw);
+      transform: rotate(1.5deg);
+      border-radius: 13% / 8%;
+    }
+    .screen:has(.film:not([hidden])) {
+      padding: 0;
+      min-height: 0;
+      background: #fffefa;
+      color: var(--ink);
+      border-radius: 12% / 7.5%;
+      overflow: hidden;
+    }
+    .screen:has(.film:not([hidden])) .status {
+      display: flex;
+      flex: 0 0 9%;
+      padding: 0 10%;
+      font-size: min(.79em, 1.85svh);
+    }
+    .screen:has(.film:not([hidden])) .battery { background: var(--ink); box-shadow: inset 0 0 0 1px #fff }
+    .screen:has(.film:not([hidden])) .compose { display: none }
+    .phone:has(.film:not([hidden])) .status::before { top: 3.5%; height: 3.6% }
+    .film:not([hidden]) { display: flex; flex: 1; min-height: 0; flex-direction: column }
+    .film video { width: 100%; min-height: 0; flex: 1; display: block; object-fit: contain; cursor: pointer }
+    .transport { display: flex; align-items: center; padding-inline: 5%; height: 10%; min-height: 34px }
+    .transport button { display: grid; place-items: center; width: 38px; height: 100% }
+    .transport svg { width: 17px; height: 17px }
+    .transport input { min-width: 0; flex: 1; margin: 0; height: 30px; cursor: pointer; appearance: none; background: transparent; touch-action: none }
+    .transport input::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(to right,var(--copper) var(--progress,0%),#e6dbcf 0); border-radius: 4px }
+    .transport input::-webkit-slider-thumb { appearance: none; width: 9px; height: 9px; border-radius: 50%; background: var(--copper); margin-top: -3px }
+    .transport input::-moz-range-track { height: 3px; background: #e6dbcf }
+    .transport input::-moz-range-progress { background: var(--copper) }
+    .transport input::-moz-range-thumb { background: var(--copper); width: 9px; height: 9px; border: 0 }
+    .examples { gap: clamp(9px, 1.3vw, 19px) }
+    .examples button { font-size: clamp(.78rem,1.1vw,.96rem) }
+    .examples button[aria-controls="film"]::before { content: ""; display: inline-block; border: .3em solid transparent; border-left: .47em solid currentColor; margin-inline-end: .05em }
+    @media (max-width: 760px) and (orientation: portrait), (max-width: 760px) and (min-height: 541px) {
+      .phone:has(.film:not([hidden])) {
+        max-height: min(740px, 144vw);
+        padding: 3px;
+        background: linear-gradient(125deg,#ae805d,#34271e,#dea880);
+        box-shadow: 0 11px 25px -9px #51230e75;
+        transform: none;
+      }
+      .screen:has(.film:not([hidden])) { border: 3px solid #221e1a }
+      .examples { gap: clamp(9px,3.7vw,20px) }
+    }
+    @media (max-height: 710px) and (orientation: portrait) {
+      .intro p { font-size: 14px }
+      .availability a { min-height: 35px }
     }
   </style>
 </head>
@@ -300,21 +338,25 @@
         </a>
         <span class="pending"><strong lang="en">ChatGPT</strong><span class="en">Coming soon</span><span class="ar">قريباً</span></span>
       </div>
-      <div class="films">
-        <button type="button" data-film="watch" aria-haspopup="dialog">
-          <span class="en">Watch demo</span><span class="ar">شوف كيف بشتغل</span><time dir="ltr" datetime="PT57S">0:57</time>
-        </button>
-        <button type="button" data-film="setup" aria-haspopup="dialog">
-          <span class="en">Claude setup</span><span class="ar">الربط في <bdi lang="en">Claude</bdi></span><time dir="ltr" datetime="PT36S">0:36</time>
-        </button>
-      </div>
     </section>
     <section class="demo" aria-label="Conversation examples" dir="ltr">
       <div class="phone">
         <div class="screen">
           <div class="status" aria-hidden="true">9:41 <span class="battery"></span></div>
+          <div id="film" class="film">
+            <video playsinline muted preload="none" poster="/films/guide.webp"></video>
+            <div class="transport">
+              <button type="button" id="play">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2L18 10L4 18Z"/></svg>
+              </button>
+              <input type="range" min="0" max="100" value="0" step="0.1">
+              <button type="button" id="expand">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg>
+              </button>
+            </div>
+          </div>
           <div aria-live="polite" aria-atomic="true">
-            <article id="editing" class="thread">
+            <article id="editing" class="thread" hidden>
               <p class="ask" lang="en">It was on a Friday morning that the first rain finally fell in Khartoum.</p>
               <p class="ask" lang="ar" dir="rtl">ممكن نختصر <bdi dir="rtl">الـ&nbsp;<bdi lang="en" dir="ltr">intro</bdi></bdi> شوية؟</p>
               <p lang="ar" dir="rtl">أيوة، خلّينا نبدأ بالمطرة طوالي.</p>
@@ -337,8 +379,10 @@
         </div>
       </div>
       <div class="examples">
-        <button type="button" aria-controls="editing" aria-pressed="true"><span class="en">Conversation</span><span class="ar" lang="ar">محادثة</span></button>
-        <button type="button" aria-controls="franco" aria-pressed="false"><span class="en">Latin letters</span><span class="ar" lang="ar">فرانكو</span></button>
+        <button type="button" aria-controls="film" data-movie="guide" aria-pressed="true"><span class="en">Setup</span><span class="ar" lang="ar">الإعداد</span></button>
+        <button type="button" aria-controls="film" data-movie="story" aria-pressed="false"><span class="en">Demo</span><span class="ar" lang="ar">التجربة</span></button>
+        <button type="button" aria-controls="editing" aria-pressed="false"><span class="en">Chat</span><span class="ar" lang="ar">محادثة</span></button>
+        <button type="button" aria-controls="franco" aria-pressed="false"><span class="en">Franco</span><span class="ar" lang="ar">فرانكو</span></button>
         <button type="button" aria-controls="mail" aria-pressed="false" lang="ar">من الآخر</button>
       </div>
     </section>
@@ -355,66 +399,90 @@
       <a href="https://ibrahimomer.net/about"><span class="en">Support</span><span class="ar">الدعم</span></a>
     </nav>
   </footer>
-  <dialog id="player" aria-labelledby="film-title">
-    <form method="dialog">
-      <span id="film-title"></span>
-      <button autofocus>×</button>
-    </form>
-    <video controls playsinline preload="none" dir="ltr" aria-labelledby="film-title"></video>
-  </dialog>
   <script>
     const root = document.documentElement;
     const demo = document.querySelector('.demo');
     function setLanguage(arabic) {
       root.lang = arabic ? 'ar' : 'en';
       root.dir = arabic ? 'rtl' : 'ltr';
-      demo.setAttribute('aria-label', arabic ? 'أمثلة للمحادثة' : 'Conversation examples');
+      demo.setAttribute('aria-label', arabic ? 'الإعداد وأمثلة المحادثة' : 'Setup and conversation examples');
     }
     setLanguage(location.pathname === '/ar');
     document.getElementById('language').onclick = () => {
       const arabic = root.lang === 'en';
       setLanguage(arabic);
+      updateControls();
       history.replaceState(null, '', arabic ? '/ar' : '/');
     };
 
-    const player = document.getElementById('player');
+    const examples = [...document.querySelectorAll('.examples button')];
+    const movies = examples.filter(button => button.dataset.movie);
+    const player = document.getElementById('film');
     const film = player.querySelector('video');
-    for (const button of document.querySelectorAll('.films button')) {
-      button.onclick = () => {
-        document.getElementById('film-title').textContent = button.querySelector('.' + root.lang).textContent;
-        player.querySelector('button').setAttribute('aria-label', root.lang === 'ar' ? 'إغلاق' : 'Close');
-        film.poster = '/films/' + button.dataset.film + '.webp';
-        film.src = '/films/' + button.dataset.film + '.mp4';
-        player.showModal();
-        film.play().catch(() => {
-          if (player.open) film.focus();
-        });
-      };
+    const play = document.getElementById('play');
+    const expand = document.getElementById('expand');
+    const seek = player.querySelector('input');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+    function updateControls() {
+      const ar = root.lang === 'ar';
+      const movie = movies.find(button => button.getAttribute('aria-pressed') === 'true');
+      if (movie) film.setAttribute('aria-label', movie.innerText);
+      play.setAttribute('aria-label', film.paused ? (ar ? 'تشغيل' : 'Play') : (ar ? 'إيقاف مؤقت' : 'Pause'));
+      play.querySelector('path').setAttribute('d', film.paused ? 'M4 2L18 10L4 18Z' : 'M4 2H8V18H4ZM12 2H16V18H12Z');
+      seek.setAttribute('aria-label', ar ? 'موضع الفيديو' : 'Video position');
+      expand.setAttribute('aria-label', ar ? 'ملء الشاشة' : 'Full screen');
     }
-    player.onclick = event => {
-      if (event.target === player) player.close();
+    function start() {
+      film.play().catch(updateControls);
+    }
+    play.onclick = () => film.paused ? start() : film.pause();
+    film.onclick = () => { if (!film.controls) play.click(); };
+    film.onplay = film.onpause = updateControls;
+    film.onloadedmetadata = () => seek.max = film.duration;
+    film.ontimeupdate = () => {
+      seek.value = film.currentTime;
+      seek.style.setProperty('--progress', 100 * seek.value / seek.max + '%');
     };
-    player.onclose = () => {
-      film.pause();
-      film.removeAttribute('src');
-      film.load();
+    seek.oninput = () => film.currentTime = Number(seek.value);
+    expand.onclick = () => {
+      if (film.webkitEnterFullscreen) film.webkitEnterFullscreen();
+      else if (film.requestFullscreen) {
+        film.controls = true;
+        film.requestFullscreen().catch(() => film.controls = false);
+      }
+    };
+    film.onfullscreenchange = () => film.controls = Boolean(document.fullscreenElement);
+    film.onended = () => {
+      if (!reducedMotion.matches) selectExample(movies.find(button => button.getAttribute('aria-pressed') !== 'true'));
     };
 
-    const examples = [...document.querySelectorAll('.examples button')];
-    function selectExample(selected) {
+    function selectExample(selected, autoplay = true) {
       for (const button of examples) {
         button.setAttribute('aria-pressed', button === selected);
-        document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected;
+        if (!button.dataset.movie) document.getElementById(button.getAttribute('aria-controls')).hidden = button !== selected;
       }
+      film.pause();
+      player.hidden = !selected.dataset.movie;
+      if (player.hidden) return;
+      seek.value = 0;
+      seek.style.removeProperty('--progress');
+      const path = '/films/' + selected.dataset.movie;
+      film.poster = path + '.webp';
+      film.src = path + '.mp4';
+      updateControls();
+      if (autoplay) start();
     }
     for (const button of examples) button.onclick = () => selectExample(button);
+    selectExample(movies[0], !reducedMotion.matches);
 
     const screenArea = document.querySelector('.screen');
     let touchStart;
     screenArea.addEventListener('touchstart', event => {
-      touchStart = event.touches[0].clientX;
+      touchStart = event.target === seek ? null : event.touches[0].clientX;
     }, { passive: true });
     screenArea.addEventListener('touchend', event => {
+      if (touchStart === null) return;
       const distance = touchStart - event.changedTouches[0].clientX;
       if (Math.abs(distance) < 50) return;
       const active = examples.findIndex(button => button.getAttribute('aria-pressed') === 'true');

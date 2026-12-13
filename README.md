@@ -1,13 +1,13 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="media/sudan-native.jpg">
-  <img src="media/sudan-native.gif" alt="Sudan Native follows one invitation from Sudanese Arabic to Latin letters and back to English.">
+  <img src="media/sudan-native.gif" alt="Draft an invitation in English, refine it in Sudanese Arabic and Franco, then ask for the gist of two emails with Gmail connected.">
 </picture>
 
 **[Open in Claude](https://claude.ai/customize/plugins/id/3a3d3989-667f-41c6-93c8-7034b653cf71%40anthropic-plugin-directory)** · [Website](https://sudan-native.ibrahimomer.net/) · [Privacy](https://sudan-native.ibrahimomer.net/privacy) · [Terms](https://sudan-native.ibrahimomer.net/terms) · [Support](mailto:i2pacg@gmail.com)
 
 ## Install
 
-In Claude, choose **Add**. For dictionary lookups, choose **Connect** beside **sudan-native**, keep **No sign-in** selected and choose **Add**.
+In Claude, choose **Add**. For dictionary lookups, choose **Connect** beside **sudan-native**, check the address and choose **Continue**. Keep **No sign-in** selected, scroll down and choose **Add**.
 
 ![Claude setup from Add through Connect, Continue and No sign-in to Connected.](media/setup.gif)
 
