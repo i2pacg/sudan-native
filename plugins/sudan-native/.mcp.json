@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sudan-native": {
+      "type": "http",
+      "url": "https://sudan-native.ibrahimomer.net/mcp/"
+    }
+  }
+}

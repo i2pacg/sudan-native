@@ -6,7 +6,7 @@ Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to
 
 ## Install
 
-Add Sudan Native in Claude and start chatting. The expression guide is built in and needs no extra setup.
+Add Sudan Native in Claude and start chatting. The expression guide is built in and needs no extra setup. Claude also lists an optional online dictionary with the plugin, and may contact it at startup. You don't need to connect it.
 
 In Claude Code, run
 

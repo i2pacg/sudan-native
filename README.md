@@ -7,7 +7,7 @@
 
 ## Install
 
-In Claude, choose **Add** and start chatting. The expression guide is built in and needs no extra setup.
+In Claude, choose **Add** and start chatting. The expression guide is built in and needs no extra setup. Claude also lists an optional online dictionary with the plugin, and may contact it at startup. You don't need to connect it.
 
 In Claude Code, run
 
