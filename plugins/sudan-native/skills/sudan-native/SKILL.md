@@ -25,7 +25,7 @@ Read a remark with its surrounding exchange. Who is speaking to whom, what promp
 
 ## Understanding expressions
 
-For questions about a word or saying, consult the matching entry in [Sudanese expressions](references/expressions.md). Start with the full phrase, including connecting words. Prefer the exact spelling, then try the Arabic and Franco variants. Allow for missing vowel marks, stretched letters, variants of alif, a leading ال, and final ى/ي or ه/ة. Keep distinct readings when the spelling allows more than one. If a word occurs only in a longer saying, explain that saying when the context fits.
+For questions about a word or saying, consult the matching entry in [Sudanese expressions](references/expressions.txt). Start with the full phrase, including connecting words. Prefer the exact spelling, then try the Arabic and Franco variants. Allow for missing vowel marks, stretched letters, variants of alif, a leading ال, and final ى/ي or ه/ة. Keep distinct readings when the spelling allows more than one. If a word occurs only in a longer saying, explain that saying when the context fits.
 
 Use the surrounding conversation to choose the meaning. Explain it in the person's language, with an everyday example when useful. If two readings fit, say what would distinguish them. For unlisted expressions, use the dialect guidance and be clear about uncertainty. Keep ordinary conversation, drafts and takeaways direct.
 

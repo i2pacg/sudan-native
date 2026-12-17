@@ -6,7 +6,7 @@ Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to
 
 ## Install
 
-Add Sudan Native in Claude and start chatting. The expression guide is built in and needs no extra setup. Claude also lists an optional online dictionary with the plugin, and may contact it at startup. You don't need to connect it.
+Add Sudan Native in Claude and start chatting. The expression guide is built in and needs no extra setup. Claude also lists an optional online dictionary with the plugin. You don't need to connect it.
 
 ## How to use it
 
@@ -18,7 +18,9 @@ When you want the gist, say «من الآخر». It works on a long answer, a me
 
 ## Terms and privacy
 
-Sudan Native is for noncommercial use only, including what you make with it. Read the [license and terms](https://sudan-native.ibrahimomer.net/terms). Read the [privacy](https://sudan-native.ibrahimomer.net/privacy) notice.
+Sudan Native is for noncommercial use only, including what you make with it. Read the [license and terms](https://sudan-native.ibrahimomer.net/terms).
+
+Your assistant may connect to the dictionary at startup. For a lookup, it sends just the word or phrase. The dictionary keeps no search history. You can disconnect it and keep chatting in Sudanese. See [privacy](https://sudan-native.ibrahimomer.net/privacy) for connection logs.
 
 ## Support
 
