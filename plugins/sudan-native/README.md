@@ -6,7 +6,9 @@ Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to
 
 ## Install
 
-In Claude Code, run:
+Add Sudan Native in Claude and start chatting. The expression guide is built in and needs no extra setup.
+
+In Claude Code, run
 
 ```text
 /plugin install sudan-native --marketplace i2pacg/sudan-native
@@ -16,7 +18,7 @@ In Claude Code, run:
 
 Speak Sudanese at any point in a conversation, in Arabic script, Latin letters or a mix with English. Your work stays in the language you chose for it.
 
-Ask what «ساي» means in «زعلت ساي» and how it changes in «دي قهوة ساي». Your assistant explains the sense that fits. For dictionary lookups, add the [Sudan Native Dictionary](https://sudan-native.ibrahimomer.net/dictionary) connector.
+Try asking why «جبنة» means coffee in «تعالوا نشرب جبنة» and cheese in «سندوتش جبنة».
 
 When you want the gist, say «من الآخر». It works on a long answer, a message, a document or the conversation so far. Ask for it on every long reply and it stays on until you say stop. In Claude Code, `/sudan-native:gist` does the same.
 

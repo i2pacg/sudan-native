@@ -25,9 +25,9 @@ Read a remark with its surrounding exchange. Who is speaking to whom, what promp
 
 ## Understanding expressions
 
-When the person asks what a Sudanese word or expression means or how to use it, look it up with `lookup_sudanese_expression` if connected. Look up the whole idiom first, exactly as used, including connecting words. Its meaning can be lost by splitting it into words. Send only the isolated public expression in Arabic or Franco. Leave names, private details, surrounding sentences and files in the chat. Skip lookup for ordinary conversation, drafting, takeaways and requests to stay offline.
+For questions about a word or saying, consult the matching entry in [Sudanese expressions](references/expressions.md). Start with the full phrase, including connecting words. Prefer the exact spelling, then try the Arabic and Franco variants. Allow for missing vowel marks, stretched letters, variants of alif, a leading ال, and final ى/ي or ه/ة. Keep distinct readings when the spelling allows more than one. If a word occurs only in a longer saying, explain that saying when the context fits.
 
-Use the conversation to choose among the returned meanings. A spelling variant is a possibility, not a correction. Discard meanings that don't fit the sentence. Explain the sense that fits, in the person's language, with an everyday example when useful. If the phrase has two plausible readings, explain what would distinguish them. If lookup is unavailable or finds nothing, use the references and context. Avoid speculative searches for pieces or invented spellings. Be candid about uncertainty and never attribute a guess to the dictionary.
+Use the surrounding conversation to choose the meaning. Explain it in the person's language, with an everyday example when useful. If two readings fit, say what would distinguish them. For unlisted expressions, use the dialect guidance and be clear about uncertainty. Keep ordinary conversation, drafts and takeaways direct.
 
 ## Working with the person
 

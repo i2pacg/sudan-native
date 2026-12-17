@@ -1,5 +1,0 @@
-interface:
-  display_name: "من الآخر"
-  short_description: "Get the gist in Sudanese Arabic"
-policy:
-  allow_implicit_invocation: false
