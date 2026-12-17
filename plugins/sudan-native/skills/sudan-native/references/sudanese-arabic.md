@@ -110,9 +110,7 @@ Treat `الـ` or `والـ` and its English noun as one RTL unit, even in an En
 
 Character by character, with each invisible character named in brackets:
 
-```text
-[U+2067]الـ[U+00A0][U+2066]laptop[U+2069][U+2069]
-[U+2067]والـ[U+00A0][U+2066]heat[U+00A0]pump[U+2069][U+2069]
-```
+- [U+2067]الـ[U+00A0][U+2066]laptop[U+2069][U+2069]
+- [U+2067]والـ[U+00A0][U+2066]heat[U+00A0]pump[U+2069][U+2069]
 
 Write the characters themselves in a reply. The bracketed names belong only in this reference. Keep exact strings, code and machine-readable fields free of these additions.

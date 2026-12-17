@@ -71,7 +71,7 @@ $site = 'https://sudan-native.ibrahimomer.net';
     <h1><?= $title ?></h1>
     <?php if ($page === 'dictionary' && $arabic): ?>
     <p>لمّينا في القاموس الصغير دا كلمات وتعابير من ونستنا اليومية. اسأل <bdi>Claude</bdi> عن كلمة، بوريك معناها وكيف بنستعملها في جملة.</p>
-    <p>لو عندك إضافة <bdi>Sudan Native</bdi>، فيها شرح للتعابير وأمثلة. القاموس دا خدمة منفصلة واختيارية.</p>
+    <p>لو عندك إضافة <bdi>Sudan Native</bdi>، بتشرح ليك التعابير براها، والقاموس دا معاها كمان. ما محتاج تضيفو تاني.</p>
     <h2>تضيفو في <bdi>Claude</bdi> كيف؟</h2>
     <ol>
       <li>افتح <bdi>Plugins</bdi> واضغط على <bdi>Add</bdi>. لو ما لقيتو، افتح <bdi>Customize</bdi> واختار <bdi>Connectors</bdi>، بعد داك <bdi>Add</bdi>.</li>
@@ -91,7 +91,7 @@ $site = 'https://sudan-native.ibrahimomer.net';
     <p>لو كتبت الكلمة بالفرانكو وما لقيتها، جرّب اكتبها بالعربي. في كلمات مكتوبة بالعربي بس، وممكن الكلمة البتفتّش عليها لسه ما دخلت القاموس.</p>
     <?php elseif ($page === 'dictionary'): ?>
     <p>This small dictionary covers everyday Sudanese Arabic words and sayings. Ask Claude about an expression to get its meaning and an example of how people use it.</p>
-    <p>Sudan Native includes its own guide to expressions. This online dictionary is a separate, optional service.</p>
+    <p>Already have the <strong>Sudan Native</strong> plugin? It explains expressions on its own, and this dictionary is listed with it. You don’t need to add it again.</p>
     <h2>How to add it in Claude</h2>
     <ol>
       <li>Open <b>Plugins</b> and select <b>Add</b>. If you don’t see it, try <b>Customize → Connectors</b>.</li>
@@ -111,13 +111,13 @@ $site = 'https://sudan-native.ibrahimomer.net';
     <p>If a word doesn’t come up, try writing it in Arabic letters. Some entries only have an Arabic spelling, and the word may still be missing from the dictionary.</p>
     <?php elseif ($privacy && $arabic): ?>
     <p>شرح التعابير موجود جوّة إضافة <bdi>Sudan Native</bdi>. الإضافة ما محتاجة ترسل كلامك للموقع دا.</p>
-    <p>لو ربطت القاموس المنفصل، المساعد ممكن يتصل بيهو أول ما تفتحو. لما تبحث، برسل الكلمة أو التعبير بس. خلّي بياناتك الشخصية برّة البحث. القاموس بستخدم الكلمة في الذاكرة لحدي ما يرد، وبعد داك ما بحتفظ بيها. ما في حسابات ولا سجل بحث ولا تتبّع للاستخدام.</p>
+    <p>الإضافة معاها القاموس الأونلاين كمان. المساعد ممكن يتصل بيهو أول ما تفتحو، حتى لو ما ربطتو بنفسك. الاتصال براهو ما برسل أي كلمة للبحث. لما تبحث، برسل الكلمة أو التعبير بس. خلّي بياناتك الشخصية برّة البحث. القاموس بستخدم الكلمة في الذاكرة لحدي ما يرد، وبعد داك ما بحتفظ بيها. ما في حسابات ولا سجل بحث ولا تتبّع للاستخدام.</p>
     <p>شركة الاستضافة ممكن تسجّل وقت الاتصال وحالة الرد وعنوان <bdi>IP</bdi> بتاع جهازك أو خادم المساعد، حسب الاتصال جا من وين. الشركة هي البتحدّد مدّة حفظ السجلات دي. كلمات البحث ما بتظهر في الرابط.</p>
     <p>ممكن تفصل القاموس وتواصل كلامك بالسوداني عادي. سياسة الخصوصية وإعدادات حسابك في المساعد بتنطبق على محادثاتك وملفاتك.</p>
     <p>الإيميلات في أمثلة الموقع من خيالنا. لو داير تسأل عن إيميلاتك، اربط <bdi>Gmail</bdi> بالمساعد.</p>
     <?php elseif ($privacy): ?>
     <p>Sudan Native includes its own expression guide. The plugin can explain expressions without sending your text to this site.</p>
-    <p>If you connected the separate online dictionary, your assistant may contact it at startup. A lookup sends only the word or phrase. Keep personal details out of it. The dictionary processes it in memory and discards it after the request. It has no accounts, search history or analytics.</p>
+    <p>The plugin also lists our online dictionary. Your assistant may contact it at startup, even if you didn’t connect it yourself. Connecting alone sends no search terms. A lookup sends only the word or phrase. Keep personal details out of it. The dictionary processes it in memory and discards it after the request. It has no accounts, search history or analytics.</p>
     <p>Our hosting provider may log the connection time, response status and IP address of your device or your assistant’s server, depending on which connects. The provider sets how long it keeps those logs. Search terms stay out of the URL.</p>
     <p>You can disconnect the dictionary and keep speaking Sudanese. Your assistant’s privacy policy and account controls apply to your conversations and files.</p>
     <p>The examples on this site use fictional emails. To ask about your own inbox, connect Gmail through your assistant.</p>

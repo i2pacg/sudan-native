@@ -128,7 +128,7 @@ bit · bitt
 - **بنية.** «في بت بتسأل منك برّة.» بتوصف البت من غير ما تذكر أهلها.
 - **بنت زول معيّن.** «دي بت خالتي، ساكنة معانا.» الاسم البعدها بوريك صلتها بالزول.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## بختك
 
@@ -151,14 +151,14 @@ bardu · bardo
 - **كمان.** «أنا برضو ماشي السوق.» بتضيف زول أو حاجة.
 - **حتى بعد الحصل دا.** «غيّرنا البطارية وبرضو الساعة ما اشتغلت.» النتيجة ما اتغيّرت مع إنك جرّبت حاجة تانية.
 
-[Speak Sudanese](https://www.speaksudanese.com/adverbs)
+Speak Sudanese
 
 ## بس
 
 - **دا القدر المطلوب وكفاية.** «أديني رغيفتين بس.» بعد العدد بتحدّد الكمية.
 - **لكن في حاجة تانية.** «بجي معاكم، بس ما بطوّل.» بتربط الكلام الفات بشرط أو تحفّظ.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## بعدين
 
@@ -188,7 +188,7 @@ tani · taani
 - **واحد غير دا.** «ما عندكم لون تاني؟» بتسأل عن بديل.
 - **البجي بعد الأول.** «نزلنا في تاني محطة.» قبل الاسم بتدل على الترتيب.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## تستاهل
 
@@ -203,7 +203,7 @@ tani · taani
 
 - **قطعة قماش طويلة المرأة بتلفّها حول جسمها وفوق راسها.** «أمي لبست التوب الأبيض ومشت المناسبة.» في الكلام عن اللبس السوداني.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## جا يكحّلها عماها
 
@@ -211,7 +211,7 @@ tani · taani
 
 - **حاول يصلّح حاجة زادها خراب.** «جا يكحّلها عماها، مسح البقعة خرّم القميص.» بتتقال بحسرة أو بالضحك حسب حجم الخسارة.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## جبنة
 
@@ -221,7 +221,7 @@ jabana · jabanna
 - **القهوة البتتعمل في الجَبَنة.** «تعالوا نشرب جَبَنة بعد الغدا.» فعل الشرب بيوضّح المقصود.
 - **الجِبنة البناكلها.** «أدّيني سندوتش جِبنة بالطماطم.» الكتابة من غير حركات واحدة، الأكل بفرّق المعنى.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## جنس الحالة دي
 
@@ -235,7 +235,7 @@ jahjah
 
 - **لخبط الزول وخلّاه ما عارف يبدأ من وين.** «تغيير المواعيد جهجه الناس.» بتتقال لما الترتيب يضيع.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## حبابك عشرة
 
@@ -257,7 +257,7 @@ jahjah
 - **لحق حاجة قبل ما تفوتو.** «جرى لحدي الموقف وحصّل البص.» الزمن كان ضيّق لكن لحق.
 - **لحق زول سبقو.** «أخوي مشى قدّامي وحصّلتو عند الدكان.» الاتنين بقوا في حتّة واحدة.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## ختّ
 
@@ -278,7 +278,7 @@ khash · 5ash
 - **دخل.** «الكديس خشّ المطبخ.» من برّة لجوّة.
 - **دخل في موضوع أو ورطة.** «خشّ في نقاش طويل مع الجيران.» الحكاية عن مشاركتو في الكلام.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## خشم
 
@@ -298,7 +298,7 @@ khash · 5ash
 
 - **ما بحفظ السر.** «ما تقول ليهو موضوع الهدية، خشمو خفيف.» وصف بعيب الزول، حتى لو اتقال بالضحك.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## داير
 
@@ -307,7 +307,7 @@ khash · 5ash
 - **نفسك في حاجة.** «داير أشوف المقاس الكبير.» «دايرة» للواحدة و«دايرين» للجماعة.
 - **محتاج لحاجة.** «الباب دا داير زيت.» لما توصف حاجة، بتقول الناقصها شنو.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## دقس
 
@@ -315,7 +315,7 @@ dagas
 
 - **غفل وفاتت عليهو حاجة.** «دقس ونزل في المحطة الغلط.» بين الأصحاب بتتقال بالضحك لو الغلطة بسيطة.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## ذاتو
 
@@ -324,7 +324,7 @@ dagas
 - **نفس الزول أو نفس الشي.** «دا القلم ذاتو الكنت بفتّش عليهو.» بتأكّد إنو نفسو بالضبط.
 - **كمان، حتى هو.** «أبوي ذاتو ما عرفني في الصورة.» بتلفت النظر لزول ما كنت متوقّعو.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## راقد
 
@@ -333,7 +333,7 @@ ragid · raageed
 - **متمدّد.** «الولد راقد في العنقريب بقرأ.» ممكن يكون صاحي.
 - **كتير ومتوفّر.** «المانجو في السوق راقد.» لما يكون الكلام عن وفرة الحاجة.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## راقد هبطرش
 
@@ -341,7 +341,7 @@ ragid · raageed
 
 - **متوفّر بكميات كبيرة.** «الموسم دا المانجو راقد هبطرش في السوق.» بتتقال في الونسة لما الحاجة تكون كتيرة شديد وساهل تلقاها.
 
-[Alrakoba](https://www.alrakoba.net/582012/راقدين-سلطة/) · [James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+Alrakoba · James Dickins
 
 ## روّق
 
@@ -355,7 +355,7 @@ zol · zool
 
 - **واحد من الناس.** «في زول خلّى شنطتو هنا.» «أي زول» بتشمل الناس كلهم.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## سؤال جوهري
 
@@ -371,7 +371,7 @@ sakit · saakit
 - **ما بتكلّم.** «طول المشوار كان ساكت.» هنا بتوصف الزول ذاتو.
 - **من غير سبب.** «صحّاني من النوم ساكت.» بعد الفعل ممكن تجي بمعنى «ساي».
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## ساي
 
@@ -380,7 +380,7 @@ sai · saay
 - **من غير سبب معيّن.** «مالك بتضحك؟ ساي، ما في شي.» بتجي براها في الرد على «ليه؟».
 - **الموضوع بسيط، ما بستاهل كل دا.** «ما تتكلّفوا، دي لَمّة ساي.» لو بتحدّد الزمن أو العدد، قول «يومين بس».
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## سلامات
 
@@ -396,7 +396,7 @@ salamat · salaamat
 - **حلو، شكلو بعجبك.** «التوب دا لونو سمح.» مدح للشكل أو اللون.
 - **طيب، اتفقنا.** «سمح، نتلاقى بكرة الصباح.» رد على اقتراح.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## شال
 
@@ -425,7 +425,7 @@ shadeed · shadid
 - **كتير، لدرجة كبيرة.** «الشاي حلو شديد، خفّف السكر شوية.» بعد الصفة بتقوّي معناها.
 - **قوي.** «الهواء الليلة شديد.» هنا هي الصفة براها.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## شغل أي كلام
 
@@ -469,7 +469,7 @@ tawali · 6awali
 - **كل مرة، أو أغلب الوقت.** «طوالي بنلقى الدكان دا قافل.» بتحكي عن عادة بتتكرّر.
 - **قدّام من غير ما تلف.** «أمشي طوالي لحدي الإشارة.» في وصف الطريق.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## طوّلنا
 
@@ -551,7 +551,7 @@ farda
 - **صاحب قريب منك.** «يا فردة، وين مختفي مننا؟» بين الأصحاب، وبتسمعها في النداء «يا فردة».
 - **واحدة من حاجتين بجوا مع بعض.** «لقيت فردة الجزمة، التانية وين؟» في الجزم والشرابات والحاجات البتجي بالجوز.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## فكّ الريق
 
@@ -585,7 +585,7 @@ fil fadi
 - **بتوصف حاجة بتحصل هسي.** «أحمد قاعد يغسل العربية.» الفعل البعدها بوريك الشغل الحاصل.
 - **جالس.** «كان قاعد في الكرسي القريب من الباب.» الكلام هنا عن القعدة ذاتها.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## قاعد ساكت
 
@@ -613,7 +613,7 @@ fil fadi
 - **بزعل وبتنرفز بسرعة.** «قلبو حار، من أول كلمة رفع صوتو.» لو الكلام عن خناق، المقصود سرعة الغضب.
 - **ما بسكت على الغلط.** «قلبو حار، ما بشوف زول مظلوم ويخلّيه.» هنا مدح لوقفتو مع الناس.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## قلبو رهيف
 
@@ -621,7 +621,7 @@ fil fadi
 
 - **حنين وبتأثّر بسرعة.** «أبوي قلبو رهيف، بكى معانا يوم السفر.» بتتقال عن الحنية وسرعة التأثّر.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## كاتم
 
@@ -656,7 +656,7 @@ kidi · kedi
 
 - **القطّ.** «في كديس نايم تحت العربية.» للأنثى بتقول «كديسة».
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## كفّارة
 
@@ -677,7 +677,7 @@ kullu kullu · kolo kolo
 
 - **نهائي، ولا شوية.** «من الصباح ما أكلت كلو كلو.» مع النفي بتأكّد إنو ولا حاجة حصلت.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## كيفنك
 
@@ -743,7 +743,7 @@ ma ghalibna
 - **الحاجة ما موجودة.** «ما في سكر في البيت.» «ماف» مختصرة في الونسة والرسائل.
 - **الزول غايب عن المكان.** «المدير ما في، برجع العصر.» ممكن يرجع بعد شوية.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## ما قصّرت
 
@@ -771,7 +771,7 @@ marag
 - **طلع من المكان.** «مرق من البيت بدري.» الزول نفسو هو الطلع.
 - **طلّع حاجة من محلّها.** «مرق المفتاح من جيبو.» هنا في حاجة أخدها من جوّة.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## مشتاقين
 
@@ -799,7 +799,7 @@ mushtageen · moshtageen · mishtageen · mushtaqeen
 - **بعتذر ليك على الحصل.** «معليش، نسيت أرجّع ليك الكتاب.» الاعتذار جاي من الزول القصّر.
 - **حصل خير، ما تشيل هم.** «معليش، أنا ذاتي جيت هسي.» رد على زول اعتذر ليك.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## ملان
 
@@ -848,7 +848,7 @@ nasaba · nasaaba
 
 - **أهل بينك وبينهم عرس.** «نحنا وجيراننا بقينا نسابة بعد عرس أخوي.» أهل مرتك أو راجلك، وبرضو الأهل الاتناسبوا معاكم.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## نفَسو قايم
 
@@ -863,7 +863,7 @@ nafeer · nafir
 
 - **ناس اتلمّوا يساعدوا بعض من غير قروش.** «أهل الحِلّة عملوا نفير لنضافة المدرسة.» الناس بتشارك بوقتها وشغلها.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## هدّ حيلي
 
@@ -879,7 +879,7 @@ nafeer · nafir
 - **في الوقت دا.** «أنا هسي في السوق.» «هسي دي» بتأكّد إنك بتتكلم عن اللحظة دي.
 - **قبل شوية.** «هسي شفتو مارق من هنا.» مع فعل حصل قريب، الزمن فات لكن ما بعيد.
 
-[James Dickins](https://www.phil.muni.cz/linguistica/dickins/)
+James Dickins
 
 ## والله
 

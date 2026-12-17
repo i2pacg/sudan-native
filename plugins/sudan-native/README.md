@@ -8,12 +8,6 @@ Your assistant speaks Sudanese Arabic the way we do. Start in English, switch to
 
 Add Sudan Native in Claude and start chatting. The expression guide is built in and needs no extra setup. Claude also lists an optional online dictionary with the plugin, and may contact it at startup. You don't need to connect it.
 
-In Claude Code, run
-
-```text
-/plugin install sudan-native --marketplace i2pacg/sudan-native
-```
-
 ## How to use it
 
 Speak Sudanese at any point in a conversation, in Arabic script, Latin letters or a mix with English. Your work stays in the language you chose for it.
