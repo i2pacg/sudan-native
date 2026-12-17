@@ -7,9 +7,7 @@
 
 ## Install
 
-In Claude, choose **Add**. For dictionary lookups, choose **Connect** beside **sudan-native**, check the address and choose **Continue**. Keep **No sign-in** selected, scroll down and choose **Add**.
-
-![Claude setup from Add through Connect, Continue and No sign-in to Connected.](media/setup.gif)
+In Claude, choose **Add**.
 
 In Claude Code:
 
@@ -21,21 +19,19 @@ In Claude Code:
 
 Just speak Sudanese, at any point, in Arabic or Latin letters. When you want the gist of a long answer, a message or a document, say «من الآخر».
 
-Ask what «ساي» means in «زعلت ساي» and how it changes in «دي قهوة ساي». With the dictionary connected, your assistant can look up the expression and explain it in context.
+Ask what «ساي» means in «زعلت ساي» and how it changes in «دي قهوة ساي». Your assistant explains the sense that fits. For dictionary lookups, add the [Sudan Native Dictionary](https://sudan-native.ibrahimomer.net/dictionary) connector.
 
 ![Two chats. In one, a question in Latin letters gets a Sudanese answer about tea for guests. In the other, «من الآخر» gets a short Sudanese summary of two emails.](media/conversations.jpg)
 
-Your assistant may connect to the dictionary at startup. For a lookup, it sends just the word or phrase. The dictionary keeps no search history. You can disconnect it and keep chatting in Sudanese. See [privacy](https://sudan-native.ibrahimomer.net/privacy) for connection logs.
+## The dictionary
 
-## Just the dictionary
-
-To look up words without the plugin, add a custom connector in Claude with this address. There is nothing to sign in to.
+To look up Sudanese words and expressions, add a custom connector in Claude with this address. There is nothing to sign in to.
 
 ```text
 https://sudan-native.ibrahimomer.net/mcp
 ```
 
-Then ask, for example, "What does «خشمو خفيف» mean in Sudanese Arabic?" If a word in Latin letters isn't found, try it in Arabic letters. The [dictionary guide](https://sudan-native.ibrahimomer.net/dictionary) has each step. The plugin already includes the dictionary.
+Then ask, for example, "What does «خشمو خفيف» mean in Sudanese Arabic?" If a word in Latin letters isn't found, try it in Arabic letters. The [dictionary guide](https://sudan-native.ibrahimomer.net/dictionary) has each step.
 
 For noncommercial use only, including what you make with it.
 
